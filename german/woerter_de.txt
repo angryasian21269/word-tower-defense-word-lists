@@ -395,6 +395,7 @@ Abessinier
 Abessiv
 Abessive
 Abfackeln
+Abfahren
 Abfahrer
 Abfahrt
 Abfahrten
@@ -403,7 +404,6 @@ Abfahrtshallen
 Abfahrtsliste
 Abfahrtslisten
 Abfahrtsplan
-Abfahrtsplane
 Abfahrtspläne
 Abfahrtstafel
 Abfahrtstafeln
@@ -667,6 +667,7 @@ Abkomme
 Abkommen
 Abkopplung
 Abkopplungen
+Abkratzen
 Abkunft
 Abkupfern
 Abkömmling
@@ -716,7 +717,6 @@ Ablaufdiagramm
 Ablaufdiagramme
 Ablaufen
 Ablaufplan
-Ablaufplane
 Ablaufpläne
 Ablaufsteuerung
 Ablaufstrang
@@ -783,6 +783,7 @@ Abmahnschreiben
 Abmahnung
 Abmahnungen
 Abmarkung
+Abmarsch
 Abmeiern
 Abmelden
 Abmeldung
@@ -797,6 +798,7 @@ Abmähen
 Abmäher
 Abmäherin
 Abmäherinnen
+Abmärsche
 Abnabelung
 Abnabelungen
 Abnablung
@@ -1476,6 +1478,7 @@ Abwürfe
 Abwürgen
 Abwürger
 Abzahlung
+Abzapfen
 Abzehrung
 Abzeichen
 Abzeichnen
@@ -1489,6 +1492,7 @@ Abziehungen
 Abzinsung
 Abzocke
 Abzocken
+Abzocker
 Abzockerei
 Abzockergebühr
 Abzockgebühr
@@ -1833,6 +1837,8 @@ Aderhäute
 Aderlass
 Aderlasse
 Adern
+Aderpresse
+Aderpressen
 Aderung
 Ades
 Adessiv
@@ -1957,6 +1963,7 @@ Adressteile
 Adriahöhe
 Adrianopelrot
 Adriasporn
+Adsorbieren
 Adsorption
 Adstrat
 Adstrate
@@ -2009,6 +2016,7 @@ Aera
 Aeraen
 Aerobatik
 Aerobic
+Aerobier
 Aerobiologie
 Aerobiont
 Aerobionten
@@ -2302,7 +2310,6 @@ Ahnherrinnen
 Ahnin
 Ahninnen
 Ahnmutter
-Ahnmuttern
 Ahnmütter
 Ahnung
 Ahnungen
@@ -2555,7 +2562,6 @@ Aktionsfelder
 Aktionsgruppe
 Aktionsgruppen
 Aktionsplan
-Aktionsplane
 Aktionspläne
 Aktionspreis
 Aktionspreise
@@ -2693,7 +2699,6 @@ Alaunstein
 Alaunsteine
 Alaunstift
 Alaunstifte
-Alaunstifter
 Alawit
 Alawiten
 Alawitin
@@ -3033,6 +3038,7 @@ Allwissenheit
 Allylchlorid
 Allzweckwaffe
 Allöopathie
+Allüre
 Allüren
 Alm
 Almadinrot
@@ -3138,6 +3144,11 @@ Alpweiden
 Alpwirtschaft
 Alpwirtschaften
 Alpöhi
+Alraun
+Alraune
+Alraunen
+Alraunwurzel
+Alraunwurzeln
 Als
 Alsdorfer
 Alsdorferin
@@ -3163,7 +3174,9 @@ Altargerät
 Altargeräte
 Altarm
 Altarme
+Altarraum
 Altarretabel
+Altarräume
 Altarssakrament
 Altarweihe
 Altarweihen
@@ -3202,7 +3215,6 @@ Altenquotient
 Altenquotienten
 Altenstift
 Altenstifte
-Altenstifter
 Altenteil
 Altenteile
 Altenteiler
@@ -4337,6 +4349,7 @@ Animus
 Anion
 Anione
 Anionennachweis
+Anis
 Anisbrötli
 Anisette
 Anisettes
@@ -4537,6 +4550,7 @@ Anmache
 Anmachen
 Anmachspruch
 Anmachsprüche
+Anmarsch
 Anmassen
 Anmassung
 Anmassungen
@@ -4562,6 +4576,7 @@ Anmut
 Anmuten
 Anmutung
 Anmutungen
+Anmärsche
 Annaberger
 Annabergerin
 Annabergerinnen
@@ -4641,6 +4656,8 @@ Anprangerungen
 Anpreisen
 Anprobe
 Anproben
+Anprobieren
+Anprobierkabine
 Anrainer
 Anrainerstaat
 Anrainerstaaten
@@ -5150,7 +5167,6 @@ Antriebsfedern
 Antriebskraft
 Antriebskräfte
 Antriebsmangel
-Antriebsmangeln
 Antriebsmängel
 Antriebsrad
 Antriebsräder
@@ -5543,7 +5559,6 @@ Aprikose
 Aprikosen
 Aprikosenbaum
 Aprikosenbrand
-Aprikosenbrands
 Aprikosenbrände
 Aprikosenbäume
 Aprikosenkern
@@ -5701,7 +5716,6 @@ Arbeitsflächen
 Arbeitsfolge
 Arbeitsfolgen
 Arbeitsgang
-Arbeitsgangs
 Arbeitsgebiet
 Arbeitsgebiete
 Arbeitsgericht
@@ -5765,7 +5779,6 @@ Arbeitspensen
 Arbeitspensum
 Arbeitspflicht
 Arbeitsplan
-Arbeitsplane
 Arbeitsplatte
 Arbeitsplatten
 Arbeitsplatz
@@ -6429,6 +6442,24 @@ Assessoren
 Assessorin
 Assessorinnen
 Asset
+Assiette
+Assietten
+Assimilation
+Assimilationen
+Assimilieren
+Assimilierung
+Assistent
+Assistenten
+Assistentin
+Assistentinnen
+Assistenz
+Assistenzarzt
+Assistenzen
+Assistenzhund
+Assistenzhunde
+Assistenzsystem
+Assistenzärzte
+Assistieren
 Assonanz
 Assonanzen
 Assoziation
@@ -6506,14 +6537,6 @@ Asturianisch
 Astwerk
 Astwerke
 Asyl
-Asylant
-Asylanten
-Asylantenheim
-Asylantenheime
-Asylantin
-Asylantinnen
-Asylantrag
-Asylanträge
 Asylberechtigte
 Asylbewerber
 Asylbewerberin
@@ -7067,9 +7090,11 @@ Aufmachen
 Aufmacher
 Aufmachung
 Aufmachungen
+Aufmarsch
 Aufmerksamkeit
 Aufmischen
 Aufmunterung
+Aufmärsche
 Aufmüpfigkeit
 Aufmüpfigkeiten
 Aufnahme
@@ -7430,7 +7455,6 @@ Augenstern
 Augensterne
 Augenstift
 Augenstifte
-Augenstifter
 Augentest
 Augenteste
 Augentests
@@ -7912,6 +7936,7 @@ Auspressen
 Auspresser
 Auspresserin
 Auspresserinnen
+Ausprobieren
 Ausprägung
 Ausprägungen
 Auspuff
@@ -7949,6 +7974,8 @@ Ausrenkungen
 Ausrichten
 Ausrichtung
 Ausrichtungen
+Ausritt
+Ausritte
 Ausrottung
 Ausrottungen
 Ausruf
@@ -8845,6 +8872,8 @@ Backformen
 Backgammon
 Background
 Backhaus
+Backhefe
+Backhefen
 Backhendl
 Backhendln
 Backhuhn
@@ -9004,7 +9033,6 @@ Bahnböschung
 Bahnböschungen
 Bahndamm
 Bahndammbrand
-Bahndammbrands
 Bahndammbrände
 Bahndrehimpuls
 Bahndrehimpulse
@@ -9171,6 +9199,9 @@ Balgerei
 Balgereien
 Balgfrucht
 Balgfrüchte
+Balggeschwulst
+Balggeschwulste
+Balggeschwülste
 Balgwerk
 Balgwerke
 Balinese
@@ -9202,7 +9233,6 @@ Balkenkreuz
 Balkenkreuze
 Balkenköpfe
 Balkenplan
-Balkenplane
 Balkenpläne
 Balkenstein
 Balkensteine
@@ -9521,7 +9551,6 @@ Bankraube
 Bankrott
 Bankrotte
 Bankrottfall
-Bankrottfallen
 Bankrottfälle
 Bankrottgehen
 Bankräuber
@@ -9580,6 +9609,9 @@ Barben
 Barbette
 Barbetten
 Barbie
+Barbier
+Barbiere
+Barbieren
 Barceloner
 Barchend
 Barchende
@@ -9689,8 +9721,10 @@ Barrikade
 Barrikaden
 Barrio
 Bars
+Barsch
 Barschaft
 Barschaften
+Barsche
 Barsieb
 Barsiebe
 Barstuhl
@@ -9997,7 +10031,6 @@ Bauerlaubnisse
 Bauern
 Bauernburg
 Bauernburgen
-Bauernbürge
 Bauernfrühstück
 Bauernfänger
 Bauernfängerei
@@ -10051,7 +10084,6 @@ Baugerüste
 Baugesuch
 Baugesuche
 Bauglas
-Bauglasen
 Baugläser
 Baugrube
 Baugruben
@@ -10158,6 +10190,7 @@ Baumschule
 Baumschulen
 Baumschwamm
 Baumschwämme
+Baumstamm
 Baumstraße
 Baumstraßen
 Baumstruktur
@@ -10166,6 +10199,7 @@ Baumstrunk
 Baumstrunke
 Baumstrünke
 Baumstumpf
+Baumstämme
 Baumstümpfe
 Baumwipfel
 Baumwipfelpfad
@@ -12054,7 +12088,6 @@ Betjare
 Beton
 Betonburg
 Betonburgen
-Betonbürge
 Betone
 Betonelement
 Betonelemente
@@ -12062,6 +12095,8 @@ Betonfertigteil
 Betongold
 Betonieren
 Betonierer
+Betonklotz
+Betonklötze
 Betonkopf
 Betonköpfe
 Betonmauer
@@ -12644,7 +12679,6 @@ Bienenhäuschen
 Bienenhäuser
 Bienenkorb
 Bienenkraut
-Bienenkrauts
 Bienenkräuter
 Bienenkönig
 Bienenkönigin
@@ -12726,9 +12760,7 @@ Bildauflösungen
 Bildausstellung
 Bildbestandteil
 Bildbruch
-Bildbruchen
 Bildbrüche
-Bildbrücher
 Bildchen
 Bildelement
 Bildelemente
@@ -12848,7 +12880,6 @@ Bildungsbürger
 Bildungsclip
 Bildungselement
 Bildungsgang
-Bildungsgangs
 Bildungsgewebe
 Bildungsgrad
 Bildungsgrade
@@ -13264,13 +13295,13 @@ Bisamäpfel
 Bischof
 Bischofit
 Bischofsamt
-Bischofsamte
 Bischofssitz
 Bischofssitze
 Bischofsstab
 Bischofsstäbe
 Bischofsweihe
 Bischofsweihen
+Bischofsämter
 Bischofsärmel
 Bischöfe
 Bischöfin
@@ -13352,7 +13383,6 @@ Bitterspat
 Bitterspate
 Bittersüß
 Bittgang
-Bittgangs
 Bittgebet
 Bittgebete
 Bittgesuch
@@ -13420,6 +13450,7 @@ Blase
 Blasebalg
 Blasebalge
 Blasebälge
+Blasen
 Blasenbildung
 Blasenbildungen
 Blasenfüße
@@ -13506,6 +13537,8 @@ Blattzikaden
 Blau
 Blaualge
 Blaualgen
+Blaubarsch
+Blaubarsche
 Blaubart
 Blaubeere
 Blaubeeren
@@ -13541,7 +13574,6 @@ Blaukopfara
 Blaukopfaras
 Blaukopfsittich
 Blaukraut
-Blaukrauts
 Blaukreuz
 Blaukräuter
 Blaulatzara
@@ -14021,12 +14053,12 @@ Bluthusten
 Bluthänfling
 Bluthänflinge
 Blutjaspis
+Blutjaspisse
 Blutkonserve
 Blutkonserven
 Blutkrankheit
 Blutkrankheiten
 Blutkraut
-Blutkrauts
 Blutkrebs
 Blutkrebse
 Blutkreislauf
@@ -14168,6 +14200,8 @@ Blödi
 Blödian
 Blödit
 Blödite
+Blödmann
+Blödmänner
 Blödsinn
 Blödspruch
 Blödsprüche
@@ -14262,6 +14296,7 @@ Bob
 Bobcat
 Bobertalsperre
 Bobertalsperren
+Bobierrit
 Bobinger
 Bobingerin
 Bobingerinnen
@@ -14963,7 +14998,6 @@ Brandrodung
 Brandrodungen
 Brandrückstand
 Brandrückstände
-Brands
 Brandsatz
 Brandschaden
 Brandschatz
@@ -15134,6 +15168,8 @@ Brauschenken
 Brauschänke
 Brauschänken
 Brause
+Brausebad
+Brausebäder
 Brausen
 Brausepulver
 Brausetablette
@@ -15180,13 +15216,11 @@ Bravouren
 Bravourleistung
 Bravourstück
 Bravourstücke
-Bravourstücker
 Bravur
 Bravuren
 Bravurleistung
 Bravurstück
 Bravurstücke
-Bravurstücker
 Brayette
 Braß
 Bre
@@ -15264,6 +15298,8 @@ Breitnasenaffen
 Breitscheider
 Breitscheiderin
 Breitschlagen
+Breitschwert
+Breitschwerter
 Breitspur
 Breitspurbahn
 Breitspurbahnen
@@ -15321,11 +15357,9 @@ Brennelemente
 Brennen
 Brenner
 Brennerloch
-Brennerlochs
 Brennerlöcher
 Brenneröffnung
 Brennglas
-Brennglasen
 Brenngläser
 Brennholz
 Brennhölzer
@@ -15695,7 +15729,6 @@ Brucellosen
 Bruch
 Bruchbude
 Bruchbuden
-Bruchen
 Bruchfläche
 Bruchflächen
 Bruchflügel
@@ -15808,6 +15841,7 @@ Brustkästen
 Brustkörbe
 Brustnadel
 Brustnadeln
+Brustpanzer
 Brustpresse
 Brustpressen
 Brustschmerz
@@ -15825,6 +15859,9 @@ Brusttasche
 Brusttaschen
 Brustumfang
 Brustumfänge
+Brustwehr
+Brustwehre
+Brustwehren
 Brustwirbel
 Brut
 Brutalität
@@ -15925,7 +15962,6 @@ Brötchentüte
 Brötchentüten
 Brötli
 Brüche
-Brücher
 Brüchigkeit
 Brüchigkeiten
 Brücke
@@ -16015,7 +16051,6 @@ Bubenstreich
 Bubenstreiche
 Bubenstück
 Bubenstücke
-Bubenstücker
 Bubespitzle
 Bubi
 Bubikopf
@@ -16121,6 +16156,10 @@ Buchstabenlaute
 Buchstabensalat
 Buchstabensuppe
 Buchstabenwort
+Buchstabieren
+Buchstabierer
+Buchstabiererin
+Buchstabierung
 Buchstütze
 Buchstützen
 Bucht
@@ -16177,6 +16216,7 @@ Buden
 Budenbesitzerin
 Budenheimer
 Budenheimerin
+Budenzauber
 Budget
 Budgets
 Budike
@@ -16212,6 +16252,7 @@ Buhfrau
 Buhfrauen
 Buhl
 Buhle
+Buhlen
 Buhler
 Buhmann
 Buhmänner
@@ -16373,13 +16414,14 @@ Bunkeröl
 Bunkeröle
 Bunny
 Bunsenbrenner
+Buntbarsch
+Buntbarsche
 Buntbuch
 Buntbücher
 Buntfilm
 Buntfilme
 Buntfutterer
 Buntglas
-Buntglasen
 Buntgläser
 Buntgrad
 Buntheit
@@ -16533,7 +16575,6 @@ Bushof
 Business
 Businessclass
 Businessplan
-Businessplane
 Businesspläne
 Buslenker
 Buslinie
@@ -16861,7 +16902,6 @@ Bösartigkeiten
 Böschung
 Böschungen
 Böschungsbrand
-Böschungsbrands
 Böschungsbrände
 Böse
 Bösen
@@ -17124,6 +17164,7 @@ Bürschchen
 Bürscherl
 Bürstchen
 Bürste
+Bürsten
 Bürstenschnitt
 Bürstenschnitte
 Bürstenspinner
@@ -17462,6 +17503,7 @@ Cellisten
 Cellistin
 Cellistinnen
 Cello
+Cellophan
 Cellos
 Cellospieler
 Cellospielerin
@@ -18358,7 +18400,6 @@ Coiffeuse
 Coiffeusen
 Coiffure
 Coiffuren
-Coitus
 Cola
 Colas
 Colbertismus
@@ -18702,7 +18743,6 @@ Crêpes
 Cue
 Cues
 Culemeyer
-Culmerland
 Cumarin
 Cumin
 Cummingtonit
@@ -18954,6 +18994,7 @@ Dahinterhalten
 Dahlbuschbombe
 Dahlie
 Dahlien
+Daimon
 Daker
 Dakorumänisch
 Dakota
@@ -19011,7 +19052,6 @@ Damenring
 Damenringe
 Damenstift
 Damenstifte
-Damenstifter
 Damentoilette
 Damentoiletten
 Damenuhr
@@ -19254,12 +19294,13 @@ Datenfeld
 Datenfelder
 Datenfluss
 Datenflussplan
-Datenflussplane
 Datenflusspläne
 Datenflut
 Datenfluten
 Datenflüsse
 Datenintegrität
+Datenkrake
+Datenkraken
 Datenlager
 Datenleck
 Datenlecks
@@ -19283,7 +19324,6 @@ Datensatz
 Datenschema
 Datenschemas
 Datenschemata
-Datenschemen
 Datenschutz
 Datenschützer
 Datensicherheit
@@ -19359,9 +19399,7 @@ Dauerbeschuss
 Dauerbestellung
 Dauerbrenner
 Dauerbruch
-Dauerbruchen
 Dauerbrüche
-Dauerbrücher
 Dauerclinch
 Dauerdialyse
 Dauerdialysen
@@ -19416,6 +19454,7 @@ Daumen
 Daumendrücken
 Daumenkino
 Daumenkinos
+Daumenlutscher
 Daumennagel
 Daumennägel
 Daumenregel
@@ -19540,7 +19579,6 @@ Decksteine
 Deckung
 Deckungen
 Deckungsloch
-Deckungslochs
 Deckungslöcher
 Deckungslücke
 Deckungslücken
@@ -20726,7 +20764,6 @@ Dillinger
 Dillingerin
 Dillingerinnen
 Dillkraut
-Dillkrauts
 Dillkräuter
 Dilogie
 Dilution
@@ -21069,7 +21106,6 @@ Distanzsensor
 Distanzsensoren
 Distanzstück
 Distanzstücke
-Distanzstücker
 Distanzsäule
 Distanzsäulen
 Distanzwaffe
@@ -21079,7 +21115,6 @@ Distelfalter
 Distelfink
 Distelfinken
 Distelkraut
-Distelkrauts
 Distelkräuter
 Disteln
 Distension
@@ -21593,7 +21628,6 @@ Dorflinde
 Dorflinden
 Dorfmensch
 Dorfmenschen
-Dorfmenscher
 Dorfplatz
 Dorfplätze
 Dorfpolizist
@@ -21624,6 +21658,8 @@ Dormitorium
 Dorn
 Dornbeere
 Dornbeeren
+Dornbusch
+Dornbüsche
 Dorndreher
 Dornen
 Dornenbusch
@@ -21669,6 +21705,7 @@ Dosenpfand
 Dosenpfänder
 Dosenverschluss
 Dosenverschluß
+Dosenöffner
 Doserl
 Doserln
 Dosieranlage
@@ -21777,7 +21814,6 @@ Drahtsieb
 Drahtsiebe
 Drahtstift
 Drahtstifte
-Drahtstifter
 Drahtumwicklung
 Drahtverhau
 Drahtwort
@@ -21940,9 +21976,7 @@ Drehtüren
 Drehung
 Drehungen
 Drehungsbruch
-Drehungsbruchen
 Drehungsbrüche
-Drehungsbrücher
 Drehwaage
 Drehwaagen
 Drehwurm
@@ -22157,6 +22191,7 @@ Drives
 Drogdentunnel
 Drogerie
 Drogerien
+Drogist
 Drohbrief
 Drohbriefe
 Drohgebärde
@@ -22981,6 +23016,7 @@ Eckdaten
 Ecke
 Ecken
 Eckenpinkler
+Eckensteher
 Ecker
 Eckerl
 Eckerln
@@ -23256,7 +23292,6 @@ Ehrenschutz
 Ehrenschutze
 Ehrenstück
 Ehrenstücke
-Ehrenstücker
 Ehrentafel
 Ehrentafeln
 Ehrentag
@@ -23308,7 +23343,9 @@ Eibohphobie
 Eichboson
 Eichbosonen
 Eiche
+Eichel
 Eichelhäher
+Eicheln
 Eichen
 Eichenart
 Eichenarten
@@ -23543,8 +23580,11 @@ Eile
 Eileiter
 Eilfertigkeit
 Eilfertigkeiten
+Eilmarsch
+Eilmarschen
 Eilmeldung
 Eilmeldungen
+Eilmärsche
 Eilschrift
 Eilschriften
 Eilsendung
@@ -23746,7 +23786,6 @@ Eingabekonsolen
 Eingaben
 Eingabestift
 Eingabestifte
-Eingabestifter
 Eingabetaste
 Eingabetasten
 Eingabewert
@@ -23778,7 +23817,6 @@ Eingeweideschau
 Eingeweihte
 Eingeweihter
 Einglas
-Einglasen
 Eingliederung
 Eingliederungen
 Eingläser
@@ -23913,7 +23951,6 @@ Einklänge
 Einkochen
 Einkocher
 Einkochglas
-Einkochglasen
 Einkochgläser
 Einkommen
 Einkommenskluft
@@ -23989,6 +24026,7 @@ Einmarkmünze
 Einmarkmünzen
 Einmarkstück
 Einmarkstücke
+Einmarsch
 Einmelden
 Einmietbetrug
 Einmietbetrüge
@@ -23996,6 +24034,7 @@ Einmietbetrüger
 Einmischen
 Einmischung
 Einmischungen
+Einmärsche
 Einmütigkeit
 Einnahme
 Einnahmen
@@ -24022,7 +24061,6 @@ Einreibungen
 Einreichfrist
 Einreichfristen
 Einreichplan
-Einreichplane
 Einreichpläne
 Einreichung
 Einreise
@@ -24458,6 +24496,8 @@ Eisblumen
 Eisbohrkern
 Eisbohrkerne
 Eisbrecher
+Eisbruch
+Eisbrüche
 Eisbär
 Eisbären
 Eisbärin
@@ -24779,10 +24819,13 @@ Elastomere
 Elastostatik
 Elativ
 Elative
+Elb
 Elbait
 Elbaite
 Elbbrücke
 Elbbrücken
+Elbe
+Elben
 Elbenhügel
 Elbenjungfrau
 Elbenjungfrauen
@@ -24828,6 +24871,8 @@ Elefantenrunden
 Elefantenrüssel
 Elefantenvogel
 Elefantenvögel
+Elegant
+Elegants
 Eleganz
 Elegie
 Elegien
@@ -25354,8 +25399,6 @@ Endschleife
 Endschleifen
 Endschliff
 Endschliffe
-Endsieg
-Endsiege
 Endsilbe
 Endsilben
 Endspiel
@@ -25374,7 +25417,6 @@ Endstufen
 Endstände
 Endstück
 Endstücke
-Endstücker
 Endung
 Endungen
 Enduro
@@ -25542,7 +25584,6 @@ Entdeckerdrang
 Entdeckerdränge
 Entdeckerfreude
 Entdeckergeist
-Entdeckergeiste
 Entdeckung
 Entdeckungen
 Ente
@@ -25576,6 +25617,7 @@ Enterhaken
 Enterich
 Enteriche
 Enteritis
+Entermesser
 Enterokolitis
 Enterostoma
 Enterozeption
@@ -25583,7 +25625,6 @@ Entertainer
 Entertainment
 Entfacher
 Entfall
-Entfallen
 Entfaltung
 Entfaltungen
 Entfernbarkeit
@@ -25708,6 +25749,7 @@ Entmutigung
 Entmutigungen
 Entnahme
 Entnahmen
+Entnazifizieren
 Entnervung
 Entoderm
 Entomologe
@@ -26115,6 +26157,7 @@ Erbschaften
 Erbschaftsteuer
 Erbschein
 Erbscheine
+Erbschleicher
 Erbse
 Erbsen
 Erbsenreis
@@ -26145,6 +26188,7 @@ Erdalkalimetall
 Erdanziehung
 Erdanziehungen
 Erdapfel
+Erdarbeiter
 Erdartischocke
 Erdartischocken
 Erdatmosphäre
@@ -26193,7 +26237,6 @@ Erdenrunde
 Erderwärmung
 Erderwärmungen
 Erdfall
-Erdfallen
 Erdferkel
 Erdferne
 Erdfernen
@@ -26223,7 +26266,6 @@ Erdhörnchen
 Erdhügel
 Erdhügelburg
 Erdhügelburgen
-Erdhügelbürge
 Erdhülle
 Erdichtung
 Erdinger
@@ -26249,7 +26291,6 @@ Erdlichter
 Erdling
 Erdlinge
 Erdloch
-Erdlochs
 Erdläuse
 Erdlöcher
 Erdmagnetfeld
@@ -26808,6 +26849,7 @@ Ersetzbarkeit
 Ersetzen
 Ersetzung
 Ersetzungen
+Ersitzen
 Ersparnis
 Ersparnisse
 Erspartes
@@ -27892,6 +27934,7 @@ Facettenschliff
 Fach
 Fachabi
 Fachabitur
+Facharbeiter
 Facharzt
 Facharztentren
 Facharztzentren
@@ -27939,12 +27982,13 @@ Fachkenntnis
 Fachkenntnisse
 Fachkompetenz
 Fachkompetenzen
+Fachkraft
+Fachkräfte
 Fachkunde
 Fachkunden
 Fachlatein
 Fachleute
 Fachlexika
-Fachlexikas
 Fachlexiken
 Fachlexikon
 Fachlexikons
@@ -28180,7 +28224,6 @@ Fahrradweg
 Fahrradwege
 Fahrregal
 Fahrregale
-Fahrregalien
 Fahrrolle
 Fahrrollen
 Fahrräder
@@ -28573,7 +28616,6 @@ Farbfrösche
 Farbgebung
 Farbgebungen
 Farbglas
-Farbglasen
 Farbgläser
 Farbgradient
 Farbgradienten
@@ -28685,7 +28727,6 @@ Fasching
 Faschinge
 Faschings
 Faschingslied
-Faschingsliede
 Faschingslieder
 Faschingsumzug
 Faschingsumzüge
@@ -28749,7 +28790,6 @@ Fastenzeiten
 Fastfood
 Fastnacht
 Fastnachtslied
-Fastnachtsliede
 Fastnachtsumzug
 Fastnachtszeit
 Fastprimzahl
@@ -28816,6 +28856,9 @@ Faustregel
 Faustregeln
 Faustriemen
 Faustsattel
+Faustschild
+Faustschilde
+Faustschilder
 Faustschlag
 Faustschläge
 Faustsättel
@@ -28960,6 +29003,7 @@ Federzeichnung
 Federzugklemme
 Federzuglampe
 Federzugleuchte
+Fee
 Feed
 Feedback
 Feedbacks
@@ -28967,6 +29011,7 @@ Feedreader
 Feeds
 Feeling
 Feelings
+Feen
 Feenhaar
 Feenhaare
 Feenpalast
@@ -28978,7 +29023,6 @@ Feenwesen
 Feerie
 Fegefeuer
 Fegekraut
-Fegekrauts
 Fegekräuter
 Feger
 Fegerin
@@ -29102,6 +29146,8 @@ Feierstunde
 Feierstunden
 Feiertag
 Feiertage
+Feige
+Feigen
 Feigenbaum
 Feigenblatt
 Feigenblättchen
@@ -29168,7 +29214,6 @@ Feingehalt
 Feingehalte
 Feingehaltzahl
 Feingeist
-Feingeiste
 Feingeister
 Feingewicht
 Feingewichte
@@ -29368,7 +29413,6 @@ Felsburg
 Felsburgen
 Felsbänke
 Felsböden
-Felsbürge
 Felsen
 Felsenbein
 Felsenbeine
@@ -29878,6 +29922,7 @@ Fettpflanzen
 Fettpolster
 Fettpölster
 Fettschwanzmaki
+Fettsucht
 Fettsäure
 Fettsäuren
 Fettweide
@@ -29924,6 +29969,8 @@ Feuerbrände
 Feuerbälle
 Feuerböcke
 Feuerchen
+Feuerdrache
+Feuerdrachen
 Feuereisen
 Feuerfestziegel
 Feuerfisch
@@ -30011,6 +30058,8 @@ Feuerstoß
 Feuerstuhl
 Feuersturm
 Feuerstähle
+Feuerstätte
+Feuerstätten
 Feuerstöße
 Feuerstühle
 Feuerstürme
@@ -30209,7 +30258,6 @@ Filet
 Filets
 Filetstück
 Filetstücke
-Filetstücker
 Filetyp
 Filia
 Filiae
@@ -30387,7 +30435,6 @@ Finanzminister
 Finanzmärkte
 Finanzordner
 Finanzplan
-Finanzplane
 Finanzplanung
 Finanzplanungen
 Finanzpläne
@@ -30584,6 +30631,8 @@ Fischerinnen
 Fischerl
 Fischerln
 Fischermarder
+Fischernetz
+Fischernetze
 Fischfang
 Fischfresser
 Fischfrikadelle
@@ -30741,7 +30790,6 @@ Flachkreuzhacke
 Flachland
 Flachlandburg
 Flachlandburgen
-Flachlandbürge
 Flachlandtapir
 Flachlandtapire
 Flachländer
@@ -31157,7 +31205,6 @@ Fließpressen
 Fließschema
 Fließschemas
 Fließschemata
-Fließschemen
 Fließtext
 Fließtexte
 Fließvermögen
@@ -31207,7 +31254,6 @@ Flockungen
 Flockungsmittel
 Floh
 Flohkraut
-Flohkrauts
 Flohkrebs
 Flohkrebse
 Flohkräuter
@@ -31281,7 +31327,6 @@ Fluchtafel
 Fluchtafeln
 Fluchtburg
 Fluchtburgen
-Fluchtbürge
 Fluchten
 Fluchtfahrer
 Fluchtfahrzeug
@@ -31525,7 +31570,6 @@ Flurschaltungen
 Flurschäden
 Flurstück
 Flurstücke
-Flurstücker
 Flurwoche
 Flurwochen
 Flus
@@ -31533,6 +31577,8 @@ Fluse
 Flusen
 Fluss
 Flussaue
+Flussbarsch
+Flussbarsche
 Flussbett
 Flussbetten
 Flussbiegung
@@ -31948,7 +31994,6 @@ Fortepiani
 Fortepiano
 Fortepianos
 Fortfall
-Fortfallen
 Fortfälle
 Fortführung
 Fortführungen
@@ -32257,7 +32302,6 @@ Frauenfüße
 Frauengemach
 Frauengemächer
 Frauenglas
-Frauenglasen
 Frauengläser
 Frauenhandball
 Frauenhandbälle
@@ -32363,7 +32407,6 @@ Freidenker
 Freie
 Freieigentum
 Freieigentume
-Freieigentümer
 Freierin
 Freierinnen
 Freifahrt
@@ -32489,6 +32532,7 @@ Freistaaten
 Freistadt
 Freistellung
 Freistellungen
+Freistil
 Freistilringen
 Freistoss
 Freistoß
@@ -32596,6 +32640,7 @@ Fressanfall
 Fressanfälle
 Fressattacke
 Fressattacken
+Fressen
 Fresser
 Fresserei
 Fressereien
@@ -32624,6 +32669,7 @@ Frettchen
 Freude
 Freuden
 Freudenausbruch
+Freudenfeuer
 Freudengeheul
 Freudengeschrei
 Freudenschreie
@@ -32974,6 +33020,8 @@ Fräuleins
 Fröbelstern
 Fröbelsterne
 Fröhlichkeit
+Frömmelei
+Frömmeleien
 Frömmigkeit
 Frömmigkeiten
 Frömmler
@@ -33077,6 +33125,7 @@ Fuchsbeere
 Fuchsbeeren
 Fuchsberger
 Fuchsbergerin
+Fuchsen
 Fuchsenschwanz
 Fuchsenschwänze
 Fuchshai
@@ -33222,7 +33271,6 @@ Funktionsgraph
 Funktionsgraphe
 Funktionspapier
 Funktionsplan
-Funktionsplane
 Funktionspläne
 Funktionsschar
 Funktionsschare
@@ -34102,6 +34150,7 @@ Gamba
 Gambas
 Gambe
 Gamben
+Gambierinseln
 Gambit
 Gambits
 Gambrinismus
@@ -34253,11 +34302,13 @@ Gardemaße
 Garden
 Garderobe
 Garderoben
+Garderobiere
 Gardine
 Gardinen
 Gardinenleiste
 Gardinenleisten
 Gardinenpredigt
+Gardist
 Garküche
 Garküchen
 Garn
@@ -34340,7 +34391,6 @@ Gasbeton
 Gasbetone
 Gasbetons
 Gasbrand
-Gasbrands
 Gasbrände
 Gasdruckfeder
 Gasdruckregler
@@ -34530,7 +34580,6 @@ Gaukelspiel
 Gaukelspiele
 Gaukler
 Gaul
-Gauleiter
 Gaullismus
 Gaumen
 Gaumenbogen
@@ -34922,6 +34971,8 @@ Gefechtshelm
 Gefechtshelme
 Gefechtskopf
 Gefechtsköpfe
+Gefechtsmarsch
+Gefechtsmärsche
 Gefeierter
 Gefeilsche
 Gefeixe
@@ -35111,7 +35162,6 @@ Gegenmodell
 Gegenmodelle
 Gegenmutter
 Gegenmuttern
-Gegenmütter
 Gegenoffensive
 Gegenoffensiven
 Gegenpapst
@@ -35431,7 +35481,6 @@ Geissen
 Geissraute
 Geissrauten
 Geist
-Geiste
 Geister
 Geisterbahn
 Geisterbahnen
@@ -35787,7 +35836,9 @@ Geländekunde
 Geländekunden
 Geländelauf
 Geländeläufe
+Geländemarsch
 Geländemotorrad
+Geländemärsche
 Geländer
 Geländerad
 Geländesporen
@@ -36147,7 +36198,6 @@ Genuskäufe
 Genuss
 Genussmensch
 Genussmenschen
-Genussmenscher
 Genussmittel
 Genusssucht
 Genusssuchten
@@ -36161,6 +36211,7 @@ Geobiologie
 Geobotanik
 Geocaching
 Geochemie
+Geode
 Geodreieck
 Geodreiecke
 Geodäsie
@@ -36254,6 +36305,7 @@ Geratewohl
 Geratter
 Geraune
 Geraunze
+Gerben
 Gerber
 Gerberei
 Gerbereien
@@ -36321,6 +36373,7 @@ Gerinnungen
 Gerippe
 Gerissenheit
 Gerissenheiten
+Germ
 German
 Germanat
 Germanate
@@ -36346,6 +36399,7 @@ Germaniumhydrid
 Germaniumoxid
 Germaniumoxide
 Germaniumsulfid
+Germen
 Germinal
 Gernegross
 Gernegrosse
@@ -36614,9 +36668,12 @@ Geschwisterln
 Geschwollenheit
 Geschworene
 Geschworener
+Geschwulst
+Geschwulste
 Geschwurbel
 Geschwätz
 Geschwätzigkeit
+Geschwülste
 Geschwür
 Geschwüre
 Geschäft
@@ -36686,7 +36743,6 @@ Geschützrohre
 Geschützturm
 Geschütztürme
 Geseiche
-Geseichen
 Geseiere
 Geseire
 Gesell
@@ -36713,9 +36769,7 @@ Gesetzentwurf
 Gesetzentwürfe
 Gesetzesbrecher
 Gesetzesbruch
-Gesetzesbruchen
 Gesetzesbrüche
-Gesetzesbrücher
 Gesetzesgeltung
 Gesetzeshüter
 Gesetzeshüterin
@@ -36986,11 +37040,13 @@ Gewaltenteilung
 Gewaltfreiheit
 Gewaltherrscher
 Gewaltlosigkeit
+Gewaltmarsch
+Gewaltmarschen
 Gewaltmensch
 Gewaltmenschen
-Gewaltmenscher
 Gewaltmonopol
 Gewaltmonopole
+Gewaltmärsche
 Gewalttat
 Gewalttaten
 Gewalttäter
@@ -37254,6 +37310,7 @@ Ghettofäuste
 Ghettos
 Ghostwriter
 Ghostwriterin
+Ghul
 Ghusl
 Giacobiniden
 Giarol
@@ -37316,6 +37373,8 @@ Giften
 Giftigkeit
 Giftigkeiten
 Giftköder
+Giftküche
+Giftküchen
 Giftmischer
 Giftmischerin
 Giftmord
@@ -37523,7 +37582,6 @@ Glanzrolle
 Glanzrollen
 Glanzstück
 Glanzstücke
-Glanzstücker
 Glanztat
 Glanztaten
 Glanzton
@@ -37536,6 +37594,7 @@ Glasampulle
 Glasampullen
 Glasauge
 Glasaugen
+Glasaugenbarsch
 Glasbaustein
 Glasbausteine
 Glasblasen
@@ -37549,7 +37608,6 @@ Glasbläserinnen
 Glasbruchmelder
 Glasbruchsensor
 Glasdeckel
-Glasen
 Glaser
 Glaserei
 Glasereien
@@ -37726,7 +37784,6 @@ Gleichströme
 Gleichstände
 Gleichstück
 Gleichstücke
-Gleichstücker
 Gleichung
 Gleichungen
 Gleichwert
@@ -38112,6 +38169,7 @@ Gnitzen
 Gnocchi
 Gnom
 Gnome
+Gnomon
 Gnoseologie
 Gnosiologie
 Gnosis
@@ -38260,6 +38318,7 @@ Goldstickerei
 Goldstickereien
 Goldstück
 Goldstücke
+Goldsucher
 Goldwurz
 Goldwurzen
 Goldwäscher
@@ -38308,7 +38367,6 @@ Gondellieder
 Gondeln
 Gondelregal
 Gondelregale
-Gondelregalien
 Gondoliere
 Gondolieri
 Gong
@@ -38322,6 +38380,7 @@ Gonzenheimerin
 Goodwill
 Googol
 Googolplex
+Gorgone
 Gorgonzola
 Gorgonzolas
 Gorilla
@@ -38409,7 +38468,6 @@ Gottloser
 Gottlosigkeit
 Gottmensch
 Gottmenschen
-Gottmenscher
 Gottobjekt
 Gottobjekte
 Gottseibeiuns
@@ -38447,9 +38505,7 @@ Grabdenkmale
 Grabdenkmäler
 Graben
 Grabenbruch
-Grabenbruchen
 Grabenbrüche
-Grabenbrücher
 Grabenkampf
 Grabenkoffer
 Grabenkrieg
@@ -38633,7 +38689,6 @@ Graphitrohrofen
 Graphitrohröfen
 Graphitstift
 Graphitstifte
-Graphitstifter
 Graphologe
 Graphologen
 Gras
@@ -38865,7 +38920,6 @@ Grenzpolizeien
 Grenzposten
 Grenzprinzip
 Grenzprinzipe
-Grenzprinzipia
 Grenzprinzipien
 Grenzprodukt
 Grenzprodukte
@@ -38952,7 +39006,6 @@ Griffel
 Griffsicherung
 Griffstück
 Griffstücke
-Griffstücker
 Griffweite
 Griffweiten
 Grill
@@ -39107,7 +39160,6 @@ Grotte
 Grotten
 Grottenburg
 Grottenburgen
-Grottenbürge
 Groupie
 Groß
 Großadmiral
@@ -39290,6 +39342,7 @@ Großwild
 Großwohnanlage
 Großzügigkeit
 Großösterreich
+Grubber
 Grube
 Gruben
 Grubenarbeiter
@@ -39317,6 +39370,7 @@ Grufties
 Gruit
 Grumbeere
 Grumbeeren
+Grumbier
 Grummet
 Grummets
 Grums
@@ -39347,7 +39401,6 @@ Grundbücher
 Grunddaten
 Grundeigentum
 Grundeigentume
-Grundeigentümer
 Grundeinkommen
 Grundel
 Grundelement
@@ -39432,7 +39485,6 @@ Grundplatte
 Grundplatten
 Grundprinzip
 Grundprinzipe
-Grundprinzipia
 Grundprinzipien
 Grundrasse
 Grundrassen
@@ -39540,7 +39592,6 @@ Gruppendenken
 Gruppendruck
 Gruppenführer
 Gruppengeist
-Gruppengeiste
 Gruppengeister
 Gruppenhof
 Gruppenklage
@@ -39756,6 +39807,7 @@ Gucklöcher
 Guerilla
 Guerillakrieg
 Guerillakriege
+Guerillakämpfer
 Guerillarutsche
 Guerillas
 Guerillero
@@ -39798,7 +39850,9 @@ Gullys
 Gulyas
 Gummi
 Gummiadler
+Gummiband
 Gummibaum
+Gummibänder
 Gummibär
 Gummibärchen
 Gummibären
@@ -39972,6 +40026,8 @@ Gymnasiastin
 Gymnasiastinnen
 Gymnasien
 Gymnasium
+Gymnast
+Gymnasten
 Gymnastik
 Gymnemasäure
 Gymnemasäuren
@@ -40473,6 +40529,8 @@ Hagelschauer
 Hagelschlag
 Hagelschläge
 Hagelslag
+Hagelsturm
+Hagelstürme
 Hagelwetter
 Hagelzucker
 Hagener
@@ -40581,6 +40639,10 @@ Halbheit
 Halbheiten
 Halbhochpunkt
 Halbhochpunkte
+Halbieren
+Halbierer
+Halbierung
+Halbierungen
 Halbinsel
 Halbinseln
 Halbjahr
@@ -40816,6 +40878,7 @@ Hamburger
 Hamburgerin
 Hamburgerinnen
 Hamen
+Hammel
 Hammelfleisch
 Hammelsprung
 Hammelsprünge
@@ -40877,6 +40940,7 @@ Handbesen
 Handbewegung
 Handbewegungen
 Handbibliothek
+Handbohrer
 Handbreit
 Handbreite
 Handbreiten
@@ -41022,6 +41086,7 @@ Handlauf
 Handlesekunst
 Handlesekünste
 Handlesen
+Handleser
 Handleuchte
 Handleuchten
 Handlichkeit
@@ -41229,6 +41294,7 @@ Harfnerinnen
 Harissa
 Harke
 Harken
+Harlekin
 Harm
 Harmageddon
 Harmagedon
@@ -41261,7 +41327,6 @@ Harnkanal
 Harnkanälchen
 Harnkanäle
 Harnkraut
-Harnkrauts
 Harnkräuter
 Harnstau
 Harnstaue
@@ -41285,11 +41350,11 @@ Harpunier
 Harpuniere
 Harpyie
 Harpyien
+Harsch
 Hartfaserplatte
 Hartgeld
 Hartgelder
 Hartglas
-Hartglasen
 Hartgläser
 Hartheimer
 Hartheimerin
@@ -41376,7 +41441,6 @@ Hasenjunge
 Hasenjunges
 Hasenlaub
 Hasenloch
-Hasenlochs
 Hasenlöcher
 Hasenohren
 Hasenpappel
@@ -41816,10 +41880,8 @@ Haushaltsjahr
 Haushaltsjahre
 Haushaltsklippe
 Haushaltsloch
-Haushaltslochs
 Haushaltslöcher
 Haushaltsplan
-Haushaltsplane
 Haushaltspläne
 Haushaltsware
 Haushaltswaren
@@ -42072,6 +42134,8 @@ Hecht
 Hechtalligator
 Hechtbarbe
 Hechtbarben
+Hechtbarsch
+Hechtbarsche
 Hechtdorsch
 Hechtdorsche
 Hechte
@@ -42159,6 +42223,7 @@ Hefeweizen
 Heft
 Heftapparat
 Heftapparate
+Heftchen
 Hefte
 Heftel
 Hefter
@@ -42428,6 +42493,7 @@ Heizhaube
 Heizhauben
 Heizhaus
 Heizhäuser
+Heizkessel
 Heizkörper
 Heizleiter
 Heizlüfter
@@ -42457,7 +42523,6 @@ Heißluftballon
 Heißluftofen
 Heißluftöfen
 Heißmangel
-Heißmangeln
 Heißmängel
 Heißsporn
 Heißsporne
@@ -42492,13 +42557,17 @@ Heldenepen
 Heldenepos
 Heldengedicht
 Heldengedichte
+Heldenmut
 Heldensage
 Heldensagen
+Heldentat
+Heldentaten
 Heldentenor
 Heldentenore
 Heldentenöre
 Heldentod
 Heldentode
+Heldentum
 Heldin
 Heldinnen
 Heldrunger
@@ -42562,7 +42631,6 @@ Hellene
 Hellenen
 Heller
 Hellerkraut
-Hellerkrauts
 Hellerkräuter
 Helles
 Hellgelb
@@ -42664,6 +42732,7 @@ Henkelkrug
 Henkelkrüge
 Henkelmann
 Henkelmänner
+Henker
 Henkerin
 Henkerinnen
 Henkersknecht
@@ -42674,6 +42743,7 @@ Henkersmahlzeit
 Henkersmähler
 Henkerstrick
 Henkerstricke
+Henna
 Henne
 Hennen
 Hennin
@@ -42919,8 +42989,12 @@ Hernia
 Hernie
 Heroe
 Heroen
+Heroine
+Heroinen
 Heroisieren
 Heroisierer
+Heroismen
+Heroismus
 Herold
 Herolde
 Heroldsbild
@@ -42931,7 +43005,6 @@ Heroldskunst
 Heroldskünste
 Heroldsstück
 Heroldsstücke
-Heroldsstücker
 Heroldstrompete
 Heros
 Herostrat
@@ -43110,7 +43183,6 @@ Herzdame
 Herzdamen
 Herzeleid
 Herzelkraut
-Herzelkrauts
 Herzelkräuter
 Herzeln
 Herzen
@@ -43363,7 +43435,6 @@ Hexenjagd
 Hexenjagden
 Hexenkessel
 Hexenkraut
-Hexenkrauts
 Hexenkräuter
 Hexenkunst
 Hexenküche
@@ -43522,7 +43593,6 @@ Himmelbett
 Himmelbetten
 Himmelblau
 Himmelbrand
-Himmelbrands
 Himmelbrände
 Himmelfahrt
 Himmelfahrten
@@ -44226,7 +44296,6 @@ Hoheitsgewalten
 Hoheitsgewässer
 Hoheitszeichen
 Hohelied
-Hoheliede
 Hohelieder
 Hohenberger
 Hohenbergerin
@@ -44236,7 +44305,6 @@ Hohensteinerin
 Hohepriester
 Hoherpriester
 Hoheslied
-Hohesliede
 Hoheslieder
 Hohlbeere
 Hohlbeeren
@@ -44331,6 +44399,7 @@ Holunderbusch
 Holunderbüsche
 Holz
 Holzapfel
+Holzarbeiter
 Holzbesteck
 Holzbestecke
 Holzblock
@@ -44375,6 +44444,7 @@ Holzgerüst
 Holzgerüste
 Holzgewächs
 Holzgewächse
+Holzhacker
 Holzhammer
 Holzhauer
 Holzhaus
@@ -44399,10 +44469,12 @@ Holzkohle
 Holzkohlen
 Holzkopf
 Holzköpfe
+Holzlager
 Holzleiste
 Holzleisten
 Holzliege
 Holzliegen
+Holzläger
 Holzlöffel
 Holzlöffelchen
 Holzmechaniker
@@ -44430,6 +44502,7 @@ Holzschlage
 Holzschnitt
 Holzschnitte
 Holzschnitzel
+Holzschnitzer
 Holzschraube
 Holzschrauben
 Holzschuh
@@ -44437,9 +44510,9 @@ Holzschuhe
 Holzschuppen
 Holzschutz
 Holzstab
+Holzstapel
 Holzstift
 Holzstifte
-Holzstifter
 Holzstock
 Holzstäbe
 Holzstöcke
@@ -44557,7 +44630,6 @@ Honigdachse
 Honige
 Honigjäger
 Honigkraut
-Honigkrauts
 Honigkräuter
 Honigkuchen
 Honigmelone
@@ -44986,7 +45058,6 @@ Hungerleider
 Hungerlohn
 Hungerlöhne
 Hungerplan
-Hungerplane
 Hungerpläne
 Hungerquelle
 Hungerquellen
@@ -45046,7 +45117,6 @@ Husarenstreich
 Husarenstreiche
 Husarenstück
 Husarenstücke
-Husarenstücker
 Husch
 Husche
 Huschen
@@ -45111,6 +45181,7 @@ Hybridpiano
 Hybridpianos
 Hybridrad
 Hybris
+Hydra
 Hydramnion
 Hydrant
 Hydranten
@@ -45309,6 +45380,7 @@ Hypnosedierung
 Hypnosen
 Hypnotika
 Hypnotikum
+Hypnotiseur
 Hypobromit
 Hypobromite
 Hypochlorit
@@ -45447,6 +45519,7 @@ Hämling
 Hämlinge
 Hämmche
 Hämmchen
+Hämmel
 Hämmer
 Hämmerchen
 Hämmerei
@@ -45681,7 +45754,6 @@ Höhlen
 Höhlenbewohner
 Höhlenburg
 Höhlenburgen
-Höhlenbürge
 Höhlenforscher
 Höhlenforschung
 Höhlenkunde
@@ -45877,6 +45949,8 @@ Hülsenfrucht
 Hülsenfrüchte
 Hülsenfrüchtler
 Hündchen
+Hündin
+Hündinnen
 Hündlein
 Hüne
 Hünen
@@ -45996,7 +46070,6 @@ Ideengeschichte
 Ideenlehre
 Ideenlehren
 Ideenmangel
-Ideenmangeln
 Ideenmängel
 Ideenpool
 Ideenpools
@@ -47644,7 +47717,6 @@ Jagdstrategie
 Jagdstrategien
 Jagdstück
 Jagdstücke
-Jagdstücker
 Jagdszene
 Jagdszenen
 Jagdwild
@@ -47812,6 +47884,7 @@ Jasminblüte
 Jasminblüten
 Jasmine
 Jaspis
+Jaspisse
 Jass
 Jatwinger
 Jatwingisch
@@ -48449,7 +48522,6 @@ Kabinettsrat
 Kabinettsräte
 Kabinettstück
 Kabinettstücke
-Kabinettstücker
 Kabis
 Kabluna
 Kabochon
@@ -48468,6 +48540,8 @@ Kabylen
 Kabylin
 Kabylinnen
 Kabäuschen
+Kachel
+Kacheln
 Kachelofen
 Kachelung
 Kachelöfen
@@ -48518,7 +48592,6 @@ Kaffeeklappe
 Kaffeeklappen
 Kaffeeklatsch
 Kaffeekraut
-Kaffeekrauts
 Kaffeekränzchen
 Kaffeekräuter
 Kaffeekännchen
@@ -48866,7 +48939,6 @@ Kaltmamsell
 Kaltmamsellen
 Kaltmamsells
 Kaltmangel
-Kaltmangeln
 Kaltmiete
 Kaltmieten
 Kaltmängel
@@ -49004,7 +49076,6 @@ Kammratte
 Kammratten
 Kammstück
 Kammstücke
-Kammstücker
 Kammzähnerhai
 Kamp
 Kampagne
@@ -49148,7 +49219,6 @@ Kaninchenjagden
 Kaninchenkauz
 Kaninchenkäuze
 Kaninchenloch
-Kaninchenlochs
 Kaninchenlöcher
 Kaninchenplage
 Kaninchenplagen
@@ -49608,7 +49678,6 @@ Karnevalist
 Karnevalsjeck
 Karnevalsjecken
 Karnevalslied
-Karnevalsliede
 Karnevalslieder
 Karnevalsprinz
 Karnevalsprinze
@@ -49864,12 +49933,13 @@ Kaskadenketten
 Kaskadeur
 Kaskelkiez
 Kaskraut
-Kaskrauts
 Kaskräuter
 Kasper
 Kasperkopf
 Kasperköpfe
+Kasperl
 Kasperletheater
+Kasperln
 Kasperltheater
 Kaspertheater
 Kassa
@@ -50037,7 +50107,6 @@ Katasterkarten
 Katastermappe
 Katastermappen
 Katasterplan
-Katasterplane
 Katasterpläne
 Katastrophe
 Katastrophen
@@ -50063,6 +50132,7 @@ Katforiten
 Katharer
 Katharinensisch
 Katharsis
+Katheder
 Kathedrale
 Kathedralen
 Kathete
@@ -50217,6 +50287,8 @@ Kaukasoid
 Kaukasologe
 Kaukasologie
 Kaukasusvorland
+Kaulbarsch
+Kaulbarsche
 Kaule
 Kauleiste
 Kauleisten
@@ -50235,7 +50307,6 @@ Kausalordnung
 Kausalordnungen
 Kausalprinzip
 Kausalprinzipe
-Kausalprinzipia
 Kausalsatz
 Kausalsätze
 Kausch
@@ -50270,6 +50341,8 @@ Kaventsmann
 Kaventsmänner
 Kaverne
 Kavernen
+Kaviar
+Kaviare
 Kaviarlinke
 Kaviarlinker
 Kaviarlöffel
@@ -50354,9 +50427,7 @@ Kehrbesen
 Kehrblech
 Kehrbleche
 Kehrbruch
-Kehrbruchen
 Kehrbrüche
-Kehrbrücher
 Kehrdruck
 Kehrdrucke
 Kehre
@@ -50448,7 +50519,6 @@ Kelchblatt
 Kelchblätter
 Kelche
 Kelchglas
-Kelchglasen
 Kelchgläser
 Kelchkommunion
 Kelkenbusch
@@ -50621,7 +50691,6 @@ Kernbrennstoff
 Kernbrennstoffe
 Kernburg
 Kernburgen
-Kernbürge
 Kernchemie
 Kernchemiker
 Kerndisziplin
@@ -50789,7 +50858,6 @@ Kettenhund
 Kettenhunde
 Kettenkarussell
 Kettenkraut
-Kettenkrauts
 Kettenkräuter
 Kettenkurve
 Kettenkurven
@@ -51324,7 +51392,6 @@ Kirchenvater
 Kirchenvorstand
 Kirchenväter
 Kirchgang
-Kirchgangs
 Kirchgemeinde
 Kirchgemeinden
 Kirchgänge
@@ -51555,6 +51622,7 @@ Klappspaten
 Klappstuhl
 Klappstühle
 Klappyzlinder
+Klaps
 Klapsdoktor
 Klapsdoktoren
 Klapse
@@ -51892,6 +51960,7 @@ Kleinspannung
 Kleinspannungen
 Kleinstaat
 Kleinstaaten
+Kleinstaaterei
 Kleinstadt
 Kleinstadtmief
 Kleinstkind
@@ -51931,7 +52000,6 @@ Klemmleiste
 Klemmleisten
 Klemmmutter
 Klemmmuttern
-Klemmmütter
 Klemmprüfspitze
 Klemmschelle
 Klemmschellen
@@ -51939,7 +52007,6 @@ Klemmschraube
 Klemmschrauben
 Klemmstück
 Klemmstücke
-Klemmstücker
 Klempner
 Klempnerarbeit
 Klempnerei
@@ -52117,6 +52184,8 @@ Klippen
 Klippenmöwe
 Klippenmöwen
 Klippenspringen
+Klippschule
+Klippschulen
 Klirren
 Klirrfaktor
 Klirrfaktoren
@@ -52165,6 +52234,7 @@ Klopapierrollen
 Klopfbank
 Klopfbänke
 Klopfen
+Klopfer
 Klopfgeräusch
 Klopfgeräusche
 Klopfzeichen
@@ -52195,6 +52265,7 @@ Klothoide
 Klotoide
 Klotschen
 Klotz
+Kloß
 Kloßbrühe
 Kloßbrühen
 Klub
@@ -52264,6 +52335,7 @@ Klösterlein
 Klötzchen
 Klötze
 Klößchen
+Klöße
 Klüeß
 Klüfte
 Klümpchen
@@ -52305,6 +52377,8 @@ Knalle
 Knalleffekt
 Knalleffekte
 Knaller
+Knallerbse
+Knallerbsen
 Knallerpreis
 Knallerpreise
 Knallfolie
@@ -52377,6 +52451,7 @@ Kneifzange
 Kneifzangen
 Kneipchen
 Kneipe
+Kneipen
 Kneipenbummel
 Kneipenhocker
 Kneipenkaiser
@@ -52805,6 +52880,7 @@ Kohlekraftwerke
 Kohlemine
 Kohleminen
 Kohlen
+Kohlenbecken
 Kohlenbergwerk
 Kohlenbergwerke
 Kohlenchemie
@@ -53517,7 +53593,6 @@ Konkursantrag
 Konkursanträge
 Konkurse
 Konkursfall
-Konkursfallen
 Konkursfälle
 Konkursvergehen
 Konnektionismen
@@ -53704,7 +53779,6 @@ Kontermarke
 Kontermarken
 Kontermutter
 Kontermuttern
-Kontermütter
 Konterpart
 Konterparte
 Konterparts
@@ -54486,7 +54560,6 @@ Kraftmaschinen
 Kraftmeier
 Kraftmensch
 Kraftmenschen
-Kraftmenscher
 Kraftpaket
 Kraftpakete
 Kraftprobe
@@ -54554,6 +54627,8 @@ Krake
 Krakeel
 Krakeeler
 Krakelee
+Krakelei
+Krakeleien
 Krakelüre
 Krakelüren
 Kraken
@@ -54575,7 +54650,6 @@ Krampfanfall
 Krampfanfälle
 Krampfkrankheit
 Krampfkraut
-Krampfkrauts
 Krampfkräuter
 Krampfleiden
 Krampi
@@ -54719,6 +54793,7 @@ Krause
 Krausen
 Krauskohl
 Krauskohle
+Kraut
 Krauter
 Krauterer
 Krautgulasch
@@ -54729,7 +54804,6 @@ Krautköpfe
 Krautrock
 Krautrübe
 Krautrüben
-Krauts
 Krautsalat
 Krautsalate
 Krautwickel
@@ -54744,6 +54818,8 @@ Krawallmacher
 Krawallmacherei
 Krawatte
 Krawatten
+Kraxe
+Kraxen
 Krayon
 Krayons
 Kreateur
@@ -54775,6 +54851,7 @@ Krebserkrankung
 Krebserreger
 Krebserzeuger
 Krebsforschung
+Krebsgeschwulst
 Krebsmedizin
 Krebsmedizinen
 Krebstherapie
@@ -55129,6 +55206,8 @@ Kriegslist
 Kriegslisten
 Kriegsmacht
 Kriegsmann
+Kriegsmarine
+Kriegsmarinen
 Kriegsmatura
 Kriegsmaturen
 Kriegsminister
@@ -55480,6 +55559,7 @@ Krätze
 Krätzen
 Kräuselspinne
 Kräuselspinnen
+Kräuselung
 Kräuter
 Kräuterbeet
 Kräuterbeete
@@ -55489,6 +55569,7 @@ Kräutergarten
 Kräutergärten
 Kräuterhexe
 Kräuterhexen
+Kräuterkundiger
 Kräuterkäse
 Kräutermajonäse
 Kräutersoße
@@ -55568,7 +55649,6 @@ Kuchengabel
 Kuchengabeln
 Kuchengäbelchen
 Kuchenkraut
-Kuchenkrauts
 Kuchenkräuter
 Kuchenlöffel
 Kuchenmesser
@@ -55666,6 +55746,8 @@ Kuhdörfer
 Kuhfladen
 Kuhfuß
 Kuhfänger
+Kuhglocke
+Kuhglocken
 Kuhhandel
 Kuhhaut
 Kuhhirte
@@ -55980,6 +56062,7 @@ Kunststraße
 Kunststraßen
 Kunststück
 Kunststücke
+Kunsttischler
 Kunstwanderweg
 Kunstwanderwege
 Kunstwerk
@@ -56006,6 +56089,8 @@ Kupferhydroxide
 Kupferkessel
 Kupferkies
 Kupferkiese
+Kupferkopf
+Kupferköpfe
 Kupferlegierung
 Kupfermine
 Kupferminen
@@ -56545,7 +56630,6 @@ Köge
 Köhler
 Köhlerglaube
 Köhlerkraut
-Köhlerkrauts
 Köhlerkräuter
 Köhlstille
 Kölbchen
@@ -56556,7 +56640,6 @@ Kölnischwasser
 Kölnischwässer
 Kölsch
 Kölschglas
-Kölschglasen
 Kölschgläser
 Kölschkranz
 Kölschkränze
@@ -56577,6 +56660,8 @@ Königinwitwe
 Königinwitwen
 Königreich
 Königreiche
+Königsbarsch
+Königsbarsche
 Königsbauer
 Königsbauern
 Königsberger
@@ -56857,6 +56942,8 @@ Kündigungswelle
 Künette
 Künetten
 Künste
+Künstelei
+Künsteleien
 Künstler
 Künstlerfarbe
 Künstlerfarben
@@ -57161,7 +57248,6 @@ Lageregelung
 Lageregelungen
 Lagerfeuer
 Lagergang
-Lagergangs
 Lagergefäß
 Lagergefäße
 Lagergeld
@@ -57380,7 +57466,6 @@ Landesliste
 Landeslisten
 Landesminister
 Landesmutter
-Landesmuttern
 Landesmütter
 Landesparlament
 Landespolizei
@@ -57475,7 +57560,6 @@ Landmeile
 Landmeilen
 Landmensch
 Landmenschen
-Landmenscher
 Landmine
 Landminen
 Landmänner
@@ -57578,6 +57662,8 @@ Langatmigkeit
 Langbeinfliege
 Langbeinfliegen
 Langbinder
+Langbogen
+Langbögen
 Langenberger
 Langenbergerin
 Langenfelder
@@ -57771,7 +57857,6 @@ Lastersteine
 Lastgang
 Lastganglinie
 Lastganglinien
-Lastgangs
 Lastgänge
 Lastindex
 Lastindexe
@@ -57964,8 +58049,6 @@ Lauffeldröhre
 Lauffeuer
 Laufgraben
 Laufgräben
-Laufhaus
-Laufhäuser
 Laufjunge
 Laufjungen
 Laufjungens
@@ -58055,7 +58138,6 @@ Lausei
 Lauseier
 Lauser
 Lauskraut
-Lauskrauts
 Lauskräuter
 Lauswurz
 Lauswurzen
@@ -58276,7 +58358,6 @@ Lebenspartnerin
 Lebensphase
 Lebensphasen
 Lebensplan
-Lebensplane
 Lebensplanung
 Lebensplanungen
 Lebenspläne
@@ -58389,6 +58470,8 @@ Lechzen
 Leck
 Leckage
 Leckagen
+Lecken
+Lecker
 Leckerbissen
 Leckerchen
 Leckerei
@@ -58965,7 +59048,6 @@ Leitplanke
 Leitplanken
 Leitprinzip
 Leitprinzipe
-Leitprinzipia
 Leitprinzipien
 Leitrad
 Leitsatz
@@ -59072,7 +59154,6 @@ Lendenschurz
 Lendenschurze
 Lendenstück
 Lendenstücke
-Lendenstücker
 Lendentuch
 Lendentuche
 Lendentücher
@@ -59212,6 +59293,7 @@ Lernzeiten
 Lesart
 Lesarten
 Lesbarkeit
+Lesbier
 Lese
 Leseband
 Lesebands
@@ -59228,7 +59310,6 @@ Lesebücher
 Lesefähigkeit
 Lesefähigkeiten
 Leseglas
-Leseglasen
 Lesegläser
 Lesehalle
 Lesehallen
@@ -59248,6 +59329,8 @@ Leselitzen
 Lesemarke
 Lesemarken
 Lesen
+Lesepult
+Lesepulte
 Leser
 Leseratte
 Leseratten
@@ -59333,7 +59416,6 @@ Leuchtspuren
 Leuchtstab
 Leuchtstift
 Leuchtstifte
-Leuchtstifter
 Leuchtstoff
 Leuchtstoffe
 Leuchtstäbe
@@ -59409,7 +59491,6 @@ Lexemverbände
 Lexer
 Lexik
 Lexika
-Lexikas
 Lexiken
 Lexikograf
 Lexikografen
@@ -59713,7 +59794,6 @@ Liebstöckel
 Liechtensteiner
 Lied
 Liedchen
-Liede
 Lieder
 Liederchen
 Liederjahn
@@ -59751,7 +59831,6 @@ Lieferfristen
 Lieferkette
 Lieferketten
 Lieferplan
-Lieferplane
 Lieferpläne
 Lieferquelle
 Lieferquellen
@@ -59929,7 +60008,6 @@ Linienrichter
 Linienschema
 Linienschemas
 Linienschemata
-Linienschemen
 Linienspektra
 Linienspektren
 Linienspektrum
@@ -60181,7 +60259,6 @@ Lobensteinerin
 Lobeshymne
 Lobeshymnen
 Lobeslied
-Lobesliede
 Lobeslieder
 Lobestirade
 Lobestiraden
@@ -60216,7 +60293,6 @@ Lochkarte
 Lochkarten
 Lochkorrosion
 Lochkorrosionen
-Lochs
 Lochstelle
 Lochstellen
 Lochstreifen
@@ -60256,7 +60332,6 @@ Lockwort
 Lockworte
 Lockwörter
 Locus
-Loddel
 Lode
 Loden
 Lodern
@@ -60608,6 +60683,8 @@ Luftfotos
 Luftführung
 Luftführungen
 Luftgas
+Luftgeist
+Luftgeister
 Luftgewehr
 Luftgewehre
 Luftgitarre
@@ -60830,6 +60907,9 @@ Lupe
 Lupen
 Lupine
 Lupinen
+Lurch
+Lurche
+Lurchen
 Lure
 Luren
 Luschi
@@ -61124,6 +61204,8 @@ Lösungsmittel
 Lötbrenner
 Löten
 Lötkolben
+Lötlampe
+Lötlampen
 Lötmetall
 Lötmetalle
 Lötnaht
@@ -61310,6 +61392,8 @@ Machtkampf
 Machtkämpfchen
 Machtkämpfe
 Machtlosigkeit
+Machtmensch
+Machtmenschen
 Machtmissbrauch
 Machtpolitik
 Machtpolitiken
@@ -61451,7 +61535,6 @@ Magerwiese
 Magerwiesen
 Maggi
 Maggikraut
-Maggikrauts
 Maggikräuter
 Maghemit
 Magie
@@ -61818,7 +61901,6 @@ Malocher
 Malonsäure
 Malstift
 Malstifte
-Malstifter
 Malstrom
 Malströme
 Malter
@@ -62125,7 +62207,6 @@ Mappe
 Mappen
 Mapper
 Mapping
-Maquereau
 Maquis
 Maraca
 Maracas
@@ -62192,7 +62273,6 @@ Mariengrotten
 Mariengrund
 Mariengründe
 Marienkraut
-Marienkrauts
 Marienkräuter
 Marienkäfer
 Marienthaler
@@ -62345,11 +62425,13 @@ Marktschreier
 Marktsegment
 Marktsegmente
 Marktstagnation
+Marktstand
 Marktstillstand
 Marktstruktur
 Marktstrukturen
 Marktstudie
 Marktstudien
+Marktstände
 Marktsättigung
 Markttag
 Markttage
@@ -62391,9 +62473,7 @@ Marmeladenbrote
 Marmeln
 Marmor
 Marmorbruch
-Marmorbruchen
 Marmorbrüche
-Marmorbrücher
 Marmore
 Marmorkatze
 Marmorkatzen
@@ -62425,9 +62505,11 @@ Marquise
 Marquisen
 Marroni
 Mars
+Marsch
 Marschall
 Marschallstab
 Marschallstäbe
+Marschen
 Marschgeräusch
 Marschgeräusche
 Marschinsel
@@ -62595,9 +62677,7 @@ Massenbelegung
 Massenbeläge
 Massenbewegung
 Massenbruch
-Massenbruchen
 Massenbrüche
-Massenbrücher
 Massendefekt
 Massendefekte
 Massendifferenz
@@ -62629,8 +62709,6 @@ Massenmord
 Massenmorde
 Massenmorden
 Massenmörder
-Massenomen
-Massenomina
 Massenpanik
 Massenpaniken
 Massenprotest
@@ -62737,6 +62815,9 @@ Mastodonten
 Mastodynie
 Mastoptose
 Mastozyt
+Mastsau
+Mastsauen
+Mastsäue
 Mastvieh
 Mastwurf
 Mastwürfe
@@ -62787,6 +62868,8 @@ Matjes
 Matjeshering
 Matjesheringe
 Matrae
+Matratze
+Matratzen
 Matres
 Matriarchat
 Matriarchate
@@ -62823,7 +62906,6 @@ Matroschkas
 Matrose
 Matrosen
 Matrosenlied
-Matrosenliede
 Matrosenlieder
 Matrosin
 Matrosinnen
@@ -62956,6 +63038,7 @@ Mausefalle
 Mausefallen
 Mauseloch
 Mauselöcher
+Mausen
 Mauser
 Mauserl
 Mauserln
@@ -63384,6 +63467,7 @@ Mehrpreis
 Mehrpreise
 Mehrstimmigkeit
 Mehrsystembahn
+Mehrung
 Mehrwegbehälter
 Mehrwegbesteck
 Mehrwegbestecke
@@ -63670,7 +63754,6 @@ Menschenwelten
 Menschenwerk
 Menschenwerke
 Menschenwürde
-Menscher
 Menschheit
 Menschin
 Menschinnen
@@ -63998,7 +64081,6 @@ Metallstaub
 Metallstaube
 Metallstift
 Metallstifte
-Metallstifter
 Metallstäube
 Metallstück
 Metallstücke
@@ -64268,6 +64350,8 @@ Mietendeckel
 Mieter
 Mieterin
 Mieterinnen
+Miethai
+Miethaie
 Mietkaufvertrag
 Mietlager
 Mietleitung
@@ -64290,6 +64374,8 @@ Mietrendite
 Mietrenditen
 Mietshaus
 Mietshäuser
+Mietskaserne
+Mietskasernen
 Mietsoldat
 Mietsoldaten
 Mietspiegel
@@ -64466,6 +64552,8 @@ Milchfrau
 Milchfrauen
 Milchgeschäft
 Milchgeschäfte
+Milchgesicht
+Milchgesichter
 Milchglas
 Milchgläser
 Milchhändler
@@ -65303,6 +65391,7 @@ Mittelschmerzen
 Mittelschule
 Mittelschulen
 Mittelsehne
+Mittelsehnen
 Mittelsilbe
 Mittelsilben
 Mittelsleute
@@ -65630,9 +65719,7 @@ Molekülorbitale
 Molekülstruktur
 Molen
 Molenbruch
-Molenbruchen
 Molenbrüche
-Molenbrücher
 Molisekroatisch
 Moliseslawisch
 Molke
@@ -65743,6 +65830,10 @@ Monatsregeln
 Monatsschrift
 Monatsschriften
 Monatsverdienst
+Monazit
+Monazite
+Monazitsand
+Monazitsande
 Mond
 Mondamin
 Mondaufgang
@@ -65791,6 +65882,8 @@ Mondsichel
 Mondsicheln
 Mondstein
 Mondsteine
+Mondstrahl
+Mondstrahlen
 Mondsucht
 Mondsüchtiger
 Monduntergang
@@ -65805,6 +65898,17 @@ Monera
 Monetarisierung
 Monetarismus
 Moneten
+Mongole
+Mongolen
+Mongolenflut
+Mongolenfluten
+Mongolenhütte
+Mongolenhütten
+Mongolensturm
+Mongolenstürme
+Mongolin
+Mongolinnen
+Mongolistik
 Moniereisen
 Moniliasis
 Monismus
@@ -65921,7 +66025,6 @@ Montageliste
 Montagelisten
 Montagen
 Montageplan
-Montageplane
 Montagepläne
 Montagestraße
 Montagestraßen
@@ -66260,7 +66363,6 @@ Motorwägen
 Motorwäsche
 Motorwäschen
 Mottbrand
-Mottbrands
 Mottbrände
 Motte
 Mottek
@@ -66321,6 +66423,8 @@ Muffkopp
 Muffköppe
 Mufflon
 Mufflons
+Mufti
+Muftis
 Mugel
 Mugeln
 Muhar
@@ -66328,8 +66432,6 @@ Muhme
 Muhmen
 Mukosa
 Mukoviszidose
-Mulattin
-Mulattinnen
 Mulch
 Mulche
 Mulcher
@@ -66509,12 +66611,6 @@ Muschelschubser
 Muschpoke
 Muse
 Museen
-Muselman
-Muselmane
-Muselmanen
-Muselmann
-Muselmannen
-Muselmänner
 Musen
 Musensohn
 Musensöhne
@@ -66700,7 +66796,6 @@ Mustererkennung
 Musterexemplar
 Musterexemplare
 Musterfall
-Musterfallen
 Musterfälle
 Mustergatte
 Mustergatten
@@ -66767,7 +66862,6 @@ Mutterkonzerne
 Mutterkorn
 Mutterkorne
 Mutterkraut
-Mutterkrauts
 Mutterkräuter
 Mutterkuchen
 Mutterland
@@ -67047,6 +67141,7 @@ Mären
 Märker
 Märkte
 Märlein
+Märsche
 Märtyrer
 Märtyrerin
 Märtyrerinnen
@@ -67304,6 +67399,7 @@ Münchenerin
 Münchenerinnen
 Münchhauseniade
 Münchhausiade
+Münchner
 Münchnerin
 Münchnerinnen
 Münchweiler
@@ -67361,6 +67457,7 @@ Münznominal
 Münzpräganstalt
 Münzprägung
 Münzprägungen
+Münzprüfer
 Münzrand
 Münzränder
 Münzrückseite
@@ -67739,11 +67836,11 @@ Nachtsichtgerät
 Nachtstuhl
 Nachtstück
 Nachtstücke
-Nachtstücker
 Nachtstühle
 Nachttisch
 Nachttischchen
 Nachttische
+Nachttischlampe
 Nachttöpfchen
 Nachtviole
 Nachtviolen
@@ -67862,6 +67959,7 @@ Nagellack
 Nagellacke
 Nagelmykose
 Nagelmykosen
+Nageln
 Nagelpflege
 Nagelpilz
 Nagelpilze
@@ -67980,6 +68078,9 @@ Namenwort
 Namenwörter
 Namestorming
 Namhaftmachung
+Namibier
+Namibierin
+Namibierinnen
 Nandu
 Nandus
 Nanny
@@ -68168,6 +68269,7 @@ Nashörner
 Nasiräer
 Nasiräertum
 Nasopharynx
+Nass
 Nassauer
 Nassdampf
 Nassdämpfe
@@ -68326,7 +68428,6 @@ Naturlehre
 Naturlehren
 Naturmensch
 Naturmenschen
-Naturmenscher
 Naturpark
 Naturparks
 Naturphilosoph
@@ -68373,6 +68474,7 @@ Navis
 Nawaro
 Nazaräer
 Nazoräer
+Naß
 Neandertaler
 Neandertalerin
 Neanderthaler
@@ -68560,6 +68662,7 @@ Neiderinnen
 Neidhammel
 Neidhart
 Neidharte
+Neidhämmel
 Neige
 Neigen
 Neigetechnik
@@ -68835,7 +68938,6 @@ Netzneutralität
 Netzpapier
 Netzpapiere
 Netzplan
-Netzplane
 Netzplatz
 Netzpläne
 Netzplätze
@@ -69386,6 +69488,8 @@ Nikolause
 Nikoläuse
 Nikomedia
 Nikomedien
+Nilbarsch
+Nilbarsche
 Nilflughund
 Nilflughunde
 Nilgau
@@ -69398,6 +69502,8 @@ Nilosaharanisch
 Nilpferd
 Nilpferde
 Nimben
+Nimbierung
+Nimbierungen
 Nimburg
 Nimbus
 Nimbusse
@@ -70343,6 +70449,7 @@ Oberarm
 Oberarme
 Oberarmmuskel
 Oberarmmuskeln
+Oberaufseher
 Oberaufseherin
 Oberbau
 Oberbayer
@@ -70595,7 +70702,6 @@ Obstbaumwiesen
 Obstbesteck
 Obstbestecke
 Obstbrand
-Obstbrands
 Obstbrände
 Obstbäume
 Obstetrik
@@ -70605,7 +70711,6 @@ Obstgabel
 Obstgabeln
 Obstgarten
 Obstgeist
-Obstgeiste
 Obstgeister
 Obstgärten
 Obstipation
@@ -70657,6 +70762,8 @@ Ochsen
 Ochsenauge
 Ochsenaugen
 Ochsenfiesl
+Ochsenfrosch
+Ochsenfrösche
 Ochsenfurter
 Ochsenfurterin
 Ochsenhausener
@@ -71163,7 +71270,6 @@ Opernbühnen
 Opernfernglas
 Opernferngläser
 Opernglas
-Opernglasen
 Operngläser
 Operngucker
 Opernhaus
@@ -71289,6 +71395,7 @@ Orangensaft
 Orangenschale
 Orangenschalen
 Orangensäfte
+Orangerie
 Orangist
 Orangisten
 Oranier
@@ -71455,6 +71562,7 @@ Orgelkonzerte
 Orgelmetall
 Orgelmetalle
 Orgelmusiker
+Orgeln
 Orgelpfeife
 Orgelpfeifen
 Orgelpunkt
@@ -71495,6 +71603,7 @@ Ork
 Orkan
 Orkane
 Orks
+Orkus
 Orlog
 Orloge
 Orlogman
@@ -71578,7 +71687,6 @@ Ortskräfte
 Ortskurve
 Ortskurven
 Ortslexika
-Ortslexikas
 Ortslexiken
 Ortslexikon
 Ortslexikons
@@ -71656,6 +71764,8 @@ Ostafrikaner
 Ostafrikanerin
 Ostalgie
 Ostarmenien
+Ostasiate
+Ostasiaten
 Ostbelgier
 Ostbelgierin
 Ostbelgierinnen
@@ -72555,7 +72665,6 @@ Paraderüstung
 Paraderüstungen
 Paradestück
 Paradestücke
-Paradestücker
 Paradiddle
 Paradiddles
 Paradies
@@ -72819,7 +72928,6 @@ Parteifreund
 Parteifreunde
 Parteifreundin
 Parteigeist
-Parteigeiste
 Parteigeister
 Parteigenosse
 Parteigenossen
@@ -73026,10 +73134,8 @@ Passscheibe
 Passscheiben
 Passstift
 Passstifte
-Passstifter
 Passstück
 Passstücke
-Passstücker
 Passus
 Passvermerk
 Passvermerke
@@ -73576,6 +73682,7 @@ Perianalabszess
 Perianth
 Periastra
 Periastron
+Peridot
 Perigon
 Perigonium
 Perigäen
@@ -73951,6 +74058,8 @@ Pfandgeld
 Pfandhaus
 Pfandhgelder
 Pfandhäuser
+Pfandleihe
+Pfandleihen
 Pfandrecht
 Pfandrechte
 Pfandsammler
@@ -74117,7 +74226,6 @@ Pferdelein
 Pferdelenker
 Pferdemensch
 Pferdemenschen
-Pferdemenscher
 Pferdeminze
 Pferdeminzen
 Pferdemist
@@ -74155,7 +74263,6 @@ Pferdeängste
 Pferdeäpfel
 Pferdlein
 Pferdskraut
-Pferdskrauts
 Pferdskräuter
 Pfette
 Pfetten
@@ -74173,6 +74280,8 @@ Pfingstlerin
 Pfingstlerinnen
 Pfingstmontag
 Pfingstmontage
+Pfingstochse
+Pfingstochsen
 Pfingstrose
 Pfingstrosen
 Pfingsttag
@@ -74263,7 +74372,6 @@ Pflege
 Pflegeeltern
 Pflegefachkraft
 Pflegefall
-Pflegefallen
 Pflegefälle
 Pflegeheim
 Pflegeheime
@@ -74330,6 +74438,7 @@ Pflänzchen
 Pflänzling
 Pflöcke
 Pflüge
+Pflüger
 Pfortader
 Pfortadern
 Pforte
@@ -74835,9 +74944,6 @@ Piemontesinnen
 Pieninen
 Piepen
 Pieper
-Piephahn
-Piephahnen
-Piephähne
 Piepmatz
 Piepmatze
 Piepmätze
@@ -74935,6 +75041,8 @@ Pillermänner
 Pilling
 Piloarrektion
 Pilot
+Pilotbarsch
+Pilotbarsche
 Pilotbetrieb
 Pilotbetriebe
 Piloten
@@ -74980,7 +75088,6 @@ Pilzwolke
 Pilzwolken
 Piment
 Pimente
-Pimp
 Pimpf
 Pimpfe
 Pimpinelle
@@ -75061,7 +75168,6 @@ Pionen
 Pionier
 Pioniere
 Pioniergeist
-Pioniergeiste
 Pioniergeister
 Pionierin
 Pionierinnen
@@ -75176,7 +75282,6 @@ Plafond
 Plafonds
 Plage
 Plagegeist
-Plagegeiste
 Plagegeister
 Plagen
 Plagerei
@@ -75450,7 +75555,6 @@ Platzkarte
 Platzkarten
 Platzkuchen
 Platzmangel
-Platzmangeln
 Platzmängel
 Platzpatrone
 Platzpatronen
@@ -75911,7 +76015,7 @@ Polkas
 Polkatänzer
 Polkatänzerin
 Pollack
-Pollacke
+Pollacks
 Polle
 Polleiter
 Polleitern
@@ -76300,6 +76404,8 @@ Posemukel
 Posen
 Poserin
 Poserinnen
+Poseur
+Poseure
 Poseurin
 Poseurinnen
 Position
@@ -76427,7 +76533,6 @@ Postrecht
 Postrechte
 Postregal
 Postregale
-Postregalien
 Postreiter
 Postroute
 Postrouten
@@ -76452,7 +76557,6 @@ Postwertzeichen
 Postzusteller
 Postzustellung
 Postämter
-Pot
 Potacken
 Potager
 Potentat
@@ -76642,7 +76746,6 @@ Preiskrieg
 Preiskriege
 Preiskämpfe
 Preislied
-Preisliede
 Preislieder
 Preislimit
 Preislimite
@@ -76770,7 +76873,10 @@ Prestige
 Prestigeprojekt
 Pretiosen
 Pretiosität
+Preusse
 Preussen
+Preuße
+Preußen
 Preußenfahrt
 Preußenfahrten
 Preußenputsch
@@ -76882,7 +76988,6 @@ Prinzipal
 Prinzipat
 Prinzipe
 Prinzipes
-Prinzipia
 Prinzipien
 Prinzipientreue
 Prio
@@ -76945,7 +77050,6 @@ Privatlehrer
 Privatmann
 Privatmensch
 Privatmenschen
-Privatmenscher
 Privatmesse
 Privatmessen
 Privatmänner
@@ -77197,7 +77301,6 @@ Projektmoduln
 Projektor
 Projektoren
 Projektplan
-Projektplane
 Projektplanung
 Projektpläne
 Projektstudie
@@ -77421,6 +77524,9 @@ Protestierenden
 Protestkultur
 Protestkulturen
 Protestler
+Protestmarsch
+Protestmarschen
+Protestmärsche
 Proteststurm
 Proteststürme
 Protestzug
@@ -77578,7 +77684,6 @@ Prunkrüstungen
 Prunksaal
 Prunkstück
 Prunkstücke
-Prunkstücker
 Prunksäle
 Pruritus
 Prusikknoten
@@ -77792,6 +77897,7 @@ Prüfungstermine
 Prüfungswesen
 Prüfungsängste
 Prüfzeichen
+Prügel
 Prügelbock
 Prügelböcke
 Prügelei
@@ -78222,7 +78328,6 @@ Puzzlespiele
 Puzzlesteinchen
 Puzzlestück
 Puzzlestücke
-Puzzlestücker
 Puzzleteilchen
 Pyelonephritis
 Pygmäe
@@ -78500,6 +78605,7 @@ Quartett
 Quartette
 Quartier
 Quartiere
+Quartiermeister
 Quartierschein
 Quartierscheine
 Quartierzettel
@@ -78569,6 +78675,7 @@ Quell
 Quellcode
 Quellcodes
 Quelle
+Quellen
 Quellenangabe
 Quellenangaben
 Quellenführer
@@ -78789,7 +78896,9 @@ Rabengeier
 Rabengekrächze
 Rabenmutter
 Rabenmütter
+Rabenvater
 Rabenvogel
+Rabenväter
 Rabenvögel
 Raboma
 Rabulistik
@@ -79319,6 +79428,7 @@ Rasenplatz
 Rasenplätze
 Rasenspiel
 Rasenspiele
+Rasensprenger
 Rasenstück
 Rasenstücke
 Raser
@@ -79365,9 +79475,6 @@ Rassenhetze
 Rassenhetzen
 Rassenkreis
 Rassenkreise
-Rassenkunde
-Rassenlehre
-Rassenlehren
 Rassentheorie
 Rassentheorien
 Rassentrennung
@@ -79496,7 +79603,6 @@ Rattenkönige
 Rattenlinie
 Rattenlinien
 Rattenloch
-Rattenlochs
 Rattenlöcher
 Rattennest
 Rattennester
@@ -79598,6 +79704,8 @@ Rauchwolke
 Rauchwolken
 Rauchzeichen
 Raucitas
+Raufaser
+Raufasern
 Raufasertapete
 Raufasertapeten
 Raufbold
@@ -79728,6 +79836,7 @@ Rauschbeere
 Rauschbeeren
 Rauschebart
 Rauschebärte
+Rauschen
 Rauschgelb
 Rauschgelbe
 Rauschgold
@@ -79848,7 +79957,6 @@ Realitäten
 Realitätsflucht
 Realitätssinn
 Reallexika
-Reallexikas
 Reallexiken
 Reallexikon
 Reallexikons
@@ -79929,7 +80037,6 @@ Rechenbrett
 Rechenbretter
 Rechenfehler
 Rechengang
-Rechengangs
 Rechengänge
 Rechenkapazität
 Rechenknecht
@@ -80695,7 +80802,6 @@ Reimeschmiede
 Reimfabel
 Reimfabeln
 Reimlexika
-Reimlexikas
 Reimlexiken
 Reimlexikon
 Reimlexikons
@@ -80801,7 +80907,6 @@ Reisende
 Reisender
 Reisepass
 Reiseplan
-Reiseplane
 Reisepläne
 Reiseprospekt
 Reiseprospekte
@@ -81409,7 +81514,6 @@ Reststoff
 Reststoffe
 Reststück
 Reststücke
-Reststücker
 Resturlaub
 Resturlaube
 Restverlust
@@ -81458,7 +81562,6 @@ Retortenstädte
 Retoure
 Retouren
 Retourgang
-Retourgangs
 Retourgeld
 Retourgelder
 Retourgänge
@@ -82125,7 +82228,9 @@ Ritus
 Rituskirche
 Rituskirchen
 Ritz
+Ritze
 Ritzel
+Ritzen
 Ritzenflitzer
 Rivale
 Rivalen
@@ -82310,7 +82415,6 @@ Rohrstock
 Rohrstöcke
 Rohrstück
 Rohrstücke
-Rohrstücker
 Rohrverleger
 Rohrzange
 Rohrzangen
@@ -82364,6 +82468,7 @@ Rollbretter
 Rollbälle
 Rollböcke
 Rolle
+Rollen
 Rollenfach
 Rollenfächer
 Rollenförderer
@@ -82420,7 +82525,6 @@ Rollrate
 Rollraten
 Rollregal
 Rollregale
-Rollregalien
 Rollreibung
 Rollreibungen
 Rollschneider
@@ -82455,6 +82559,8 @@ Romaniotisch
 Romanisch
 Romanisierung
 Romanisierungen
+Romanist
+Romanisten
 Romanistik
 Romanistin
 Romanistinnen
@@ -82609,6 +82715,8 @@ Rotationsbomben
 Rotationskartei
 Rotauge
 Rotaugen
+Rotbarsch
+Rotbarsche
 Rotbauchara
 Rotbaucharas
 Rotbauchmeise
@@ -82676,11 +82784,11 @@ Rotkopf
 Rotkopfente
 Rotkopfenten
 Rotkraut
-Rotkrauts
 Rotkreuz
 Rotkreuze
 Rotkräuter
 Rotköpfe
+Rotlicht
 Rotlichtmilieu
 Rotlichtmilieus
 Rotlichtsünder
@@ -82843,6 +82951,8 @@ Rudelbildungen
 Rudeltaktik
 Rudeltaktiken
 Ruder
+Ruderbarsch
+Ruderbarsche
 Ruderboot
 Ruderboote
 Ruderer
@@ -82859,7 +82969,6 @@ Ruderwettkämpfe
 Rudiment
 Rudität
 Ruditäten
-Rudolfinum
 Ruf
 Rufe
 Ruffall
@@ -82943,6 +83052,8 @@ Ruhr
 Ruhrbesetzung
 Ruhrbesetzungen
 Ruhrdeutsch
+Ruhreinmarsch
+Ruhreinmärsche
 Ruhren
 Ruhrinvasion
 Ruhrinvasionen
@@ -82960,6 +83071,7 @@ Rukola
 Ruländer
 Rumba
 Rumbas
+Rumeiern
 Rumgammeln
 Rumgealbere
 Rumgeblödel
@@ -83117,7 +83229,6 @@ Russenhass
 Russenhasser
 Russenhasserin
 Russenkraut
-Russenkrauts
 Russenkräuter
 Russenmagazin
 Russenmagazine
@@ -83128,7 +83239,6 @@ Russinisch
 Russinnen
 Russisch
 Russistik
-Russki
 Russlandfeldzug
 Russlandkrise
 Russländer
@@ -83471,6 +83581,8 @@ Rücklagen
 Rücklauf
 Rückleuchte
 Rückleuchten
+Rücklicht
+Rücklichter
 Rückläufe
 Rückläufer
 Rücklöschtaste
@@ -83616,7 +83728,6 @@ Rührstange
 Rührstangen
 Rührstück
 Rührstücke
-Rührstücker
 Rührtrommel
 Rührtrommeln
 Rührung
@@ -83631,6 +83742,7 @@ Rüpelhaftigkeit
 Rüpelradler
 Rüsche
 Rüschen
+Rüssel
 Rüsselchen
 Rüsselkäfer
 Rüsselpest
@@ -83757,7 +83869,6 @@ Sachlagen
 Sachleistung
 Sachleistungen
 Sachlexika
-Sachlexikas
 Sachlexiken
 Sachlexikon
 Sachlexikons
@@ -84005,7 +84116,6 @@ Salmannsweiler
 Salme
 Salmiak
 Salmiakgeist
-Salmiakgeiste
 Salmiakgeister
 Salmler
 Salmonelle
@@ -85014,7 +85124,6 @@ Schaltpulte
 Schaltschema
 Schaltschemas
 Schaltschemata
-Schaltschemen
 Schaltsekunde
 Schaltsekunden
 Schaltspiel
@@ -85279,7 +85388,7 @@ Schaukämpfe
 Schaukästen
 Schauleder
 Schauloch
-Schaulochs
+Schaulust
 Schaulustige
 Schaulustiger
 Schaulöcher
@@ -85293,7 +85402,6 @@ Schaumfestiger
 Schaumgebäck
 Schaumgebäcke
 Schaumglas
-Schaumglasen
 Schaumgläser
 Schaumgold
 Schaumgummi
@@ -85489,7 +85597,6 @@ Schelmenromane
 Schelmenstreich
 Schelmenstück
 Schelmenstücke
-Schelmenstücker
 Schelmerei
 Schelte
 Schelten
@@ -85528,9 +85635,7 @@ Scherbenkobalt
 Scherbrett
 Scherbretter
 Scherbruch
-Scherbruchen
 Scherbrüche
-Scherbrücher
 Scherdehnung
 Scherdehnungen
 Schere
@@ -85663,7 +85768,6 @@ Schiebepuzzles
 Schieber
 Schieberegal
 Schieberegale
-Schieberegalien
 Schieberegler
 Schieberin
 Schieberinnen
@@ -85699,9 +85803,7 @@ Schiedsverträge
 Schiefe
 Schiefer
 Schieferbruch
-Schieferbruchen
 Schieferbrüche
-Schieferbrücher
 Schieferdrossel
 Schiefergas
 Schiefergase
@@ -86005,7 +86107,6 @@ Schlabberlätze
 Schlacht
 Schlachten
 Schlachtenplan
-Schlachtenplane
 Schlachtenpläne
 Schlachteplatte
 Schlachter
@@ -86213,6 +86314,11 @@ Schlammschicht
 Schlammschlacht
 Schlammteufel
 Schlamo
+Schlamper
+Schlamperei
+Schlampereien
+Schlamperich
+Schlamperiche
 Schlampigkeit
 Schlampigkeiten
 Schlandkette
@@ -86230,7 +86336,6 @@ Schlangenfraße
 Schlangengurke
 Schlangengurken
 Schlangenkraut
-Schlangenkrauts
 Schlangenmensch
 Schlangenmoos
 Schlangenmoose
@@ -86283,6 +86388,7 @@ Schlaufüchse
 Schlauheit
 Schlaukopf
 Schlauköpfe
+Schlaumeier
 Schlaumeierin
 Schlawiner
 Schlawinerin
@@ -86308,6 +86414,7 @@ Schlehdornen
 Schlehdörner
 Schlehe
 Schlehen
+Schleichen
 Schleichhandel
 Schleichhändel
 Schleichware
@@ -86318,6 +86425,8 @@ Schleichwerbung
 Schleie
 Schleien
 Schleier
+Schleiereule
+Schleiereulen
 Schleifbock
 Schleifböcke
 Schleifchen
@@ -86470,6 +86579,7 @@ Schlingpflanze
 Schlingpflanzen
 Schlips
 Schlipse
+Schlitten
 Schlittenfahrt
 Schlittengeläut
 Schlitterbahn
@@ -86504,7 +86614,6 @@ Schlotbarone
 Schlote
 Schlotfeger
 Schlotgang
-Schlotgangs
 Schlotgänge
 Schlotzer
 Schlucht
@@ -86521,7 +86630,6 @@ Schluckerin
 Schluckerinnen
 Schluckimpfung
 Schluckloch
-Schlucklochs
 Schlucklöcher
 Schluckspecht
 Schluckspechte
@@ -86668,7 +86776,6 @@ Schlüsselburgen
 Schlüsselbände
 Schlüsselbänder
 Schlüsselbünde
-Schlüsselbürge
 Schlüsselchen
 Schlüsselcode
 Schlüsselcodes
@@ -86754,9 +86861,12 @@ Schmeicheleien
 Schmeicheln
 Schmeichler
 Schmeichlerin
+Schmeissfliege
 Schmeissfliegen
 Schmeiße
 Schmeißen
+Schmeißfliege
+Schmeißfliegen
 Schmelz
 Schmelzbad
 Schmelzbäder
@@ -86770,8 +86880,9 @@ Schmelzfluss
 Schmelzfluß
 Schmelzflüsse
 Schmelzglas
-Schmelzglasen
 Schmelzgläser
+Schmelzhütte
+Schmelzhütten
 Schmelzkäse
 Schmelzmittel
 Schmelzofen
@@ -87321,7 +87432,6 @@ Schnurrhaar
 Schnurrhaare
 Schnurstück
 Schnurstücke
-Schnurstücker
 Schnute
 Schnuten
 Schnutsch
@@ -87781,9 +87891,7 @@ Schtokawisch
 Schtschi
 Schub
 Schubbruch
-Schubbruchen
 Schubbrüche
-Schubbrücher
 Schuber
 Schubertiade
 Schubfach
@@ -88138,6 +88246,7 @@ Schuppentier
 Schuppentiere
 Schups
 Schur
+Schuren
 Schurf
 Schurigelei
 Schurigeleien
@@ -88300,6 +88409,8 @@ Schußwunden
 Schwa
 Schwabacher
 Schwabber
+Schwabe
+Schwaben
 Schwabenalb
 Schwabenkrieg
 Schwabenkriege
@@ -88456,6 +88567,7 @@ Schwarzlichte
 Schwarzlichter
 Schwarzliste
 Schwarzlisten
+Schwarzmagier
 Schwarzmagierin
 Schwarzmalen
 Schwarzmaler
@@ -88654,6 +88766,7 @@ Schweizerkrieg
 Schweizerkriege
 Schweiß
 Schweißbarkeit
+Schweißbrenner
 Schweißdrüse
 Schweißdrüsen
 Schweiße
@@ -88675,7 +88788,6 @@ Schweißstellen
 Schweißtechnik
 Schweißtropfen
 Schwelbrand
-Schwelbrands
 Schwelbrände
 Schwelen
 Schwelgen
@@ -88765,6 +88877,7 @@ Schwertfisch
 Schwertfische
 Schwertkampf
 Schwertkämpfe
+Schwertkämpfer
 Schwertleite
 Schwertleiten
 Schwertlilie
@@ -88867,9 +88980,7 @@ Schwingachse
 Schwingachsen
 Schwingbesen
 Schwingbruch
-Schwingbruchen
 Schwingbrüche
-Schwingbrücher
 Schwinge
 Schwingen
 Schwinger
@@ -88909,6 +89020,7 @@ Schwitzwasser
 Schwitzwässer
 Schwof
 Schwofe
+Schwulst
 Schwund
 Schwunde
 Schwundgeld
@@ -88929,6 +89041,8 @@ Schwurgericht
 Schwurgerichte
 Schwyzerdütsch
 Schwyzertütsch
+Schwäbin
+Schwäbinnen
 Schwäche
 Schwächegefühl
 Schwächegefühle
@@ -88980,6 +89094,7 @@ Schwätzerin
 Schwätzerinnen
 Schwören
 Schwüle
+Schwülste
 Schwümm
 Schwünde
 Schwünge
@@ -89398,6 +89513,8 @@ Seebrücken
 Seebäder
 Seebär
 Seebären
+Seedeich
+Seedeiche
 Seedukation
 Seeelefant
 Seeelefanten
@@ -89507,7 +89624,6 @@ Seemannsbärte
 Seemannsgarn
 Seemannsgarne
 Seemannslied
-Seemannsliede
 Seemannslieder
 Seemeile
 Seemeilen
@@ -89655,8 +89771,8 @@ Sehkegel
 Sehkraft
 Sehkräfte
 Sehloch
-Sehlochs
 Sehlöcher
+Sehne
 Sehnen
 Sehnsucht
 Sehnsüchte
@@ -89721,6 +89837,8 @@ Seidenstrümpfe
 Seidenweber
 Seife
 Seifen
+Seifenbarsch
+Seifenbarsche
 Seifenblase
 Seifenblasen
 Seifenbläschen
@@ -89771,6 +89889,8 @@ Seiltänze
 Seiltänzer
 Seiltänzerin
 Seiltänzerinnen
+Seilwinde
+Seilwinden
 Seilziehen
 Seim
 Seime
@@ -89841,6 +89961,8 @@ Seitentür
 Seitentüren
 Seitenwagen
 Seitenwechsel
+Seitenwind
+Seitenwinde
 Seitenwägen
 Seitenzahl
 Seitenzahlen
@@ -90232,7 +90354,6 @@ Seniorenheim
 Seniorenheime
 Seniorenstift
 Seniorenstifte
-Seniorenstifter
 Seniorin
 Seniorinnen
 Seniorität
@@ -90487,8 +90608,6 @@ Seufzen
 Seufzer
 Sevennen
 Seviche
-Sexaffäre
-Sexaffären
 Sexta
 Sextaner
 Sextant
@@ -90786,6 +90905,9 @@ Signalboje
 Signalbojen
 Signale
 Signalgeber
+Signalhorn
+Signalhorne
+Signalhörner
 Signalisierung
 Signalleistung
 Signallicht
@@ -90948,6 +91070,7 @@ Silberpflegen
 Silberplatte
 Silberplatten
 Silberreiher
+Silberrotbarsch
 Silberrücken
 Silbersalz
 Silbersalze
@@ -91001,7 +91124,6 @@ Silikagel
 Silikat
 Silikate
 Silikatglas
-Silikatglasen
 Silikatgläser
 Silikon
 Silikone
@@ -91624,6 +91746,8 @@ Softdrink
 Softdrinks
 Softeis
 Softeise
+Softie
+Softies
 Softlink
 Softlinks
 Softskill
@@ -91698,6 +91822,7 @@ Soldaten
 Soldatensprache
 Soldatenzopf
 Soldatenzöpfe
+Soldateska
 Soldatin
 Soldatinnen
 Solde
@@ -92295,7 +92420,9 @@ Spagate
 Spagetti
 Spagettieis
 Spagettis
+Spaghetti
 Spaghettieis
+Spaghettis
 Spahl
 Spalier
 Spaliere
@@ -92306,6 +92433,7 @@ Spallationen
 Spalt
 Spaltbarkeit
 Spaltbarkeiten
+Spalte
 Spalten
 Spaltfunktion
 Spaltfunktionen
@@ -92345,6 +92473,7 @@ Spanierin
 Spanierinnen
 Spaniertum
 Spaniolisch
+Spanisch
 Spanischamerika
 Spankammer
 Spankammern
@@ -92359,6 +92488,7 @@ Spanndornen
 Spanndraht
 Spanndrähte
 Spanne
+Spannen
 Spanner
 Spannereule
 Spannereulen
@@ -92377,7 +92507,6 @@ Spannspindel
 Spannspindeln
 Spannstift
 Spannstifte
-Spannstifter
 Spannstock
 Spannstöcke
 Spannsystem
@@ -92607,7 +92736,6 @@ Speicherkarten
 Speicherleck
 Speicherlecks
 Speicherloch
-Speicherlochs
 Speicherlöcher
 Speichermedien
 Speichermedium
@@ -92822,7 +92950,6 @@ Spezialeffekt
 Spezialeffekte
 Spezialeinheit
 Spezialfall
-Spezialfallen
 Spezialfälle
 Spezialgebiet
 Spezialgebiete
@@ -93122,9 +93249,12 @@ Spinnentiere
 Spinnenzelle
 Spinnenzellen
 Spinnenängste
+Spinner
 Spinnerdelfin
 Spinnerdelfine
 Spinnerei
+Spinnerin
+Spinnerinnen
 Spinnewipp
 Spinnewippe
 Spinnewipps
@@ -93348,7 +93478,6 @@ Sportfora
 Sportforen
 Sportforum
 Sportgeist
-Sportgeiste
 Sportgeister
 Sportgerät
 Sportgeräte
@@ -93381,7 +93510,6 @@ Sportschuhe
 Sportsfreund
 Sportsfreunde
 Sportsgeist
-Sportsgeiste
 Sportsgeister
 Sportskanone
 Sportskanonen
@@ -93412,7 +93540,6 @@ Spottgedicht
 Spottgedichte
 Spotting
 Spottlied
-Spottliede
 Spottlieder
 Spottname
 Spottnamen
@@ -93610,6 +93737,8 @@ Sprenger
 Sprengfalle
 Sprengfallen
 Sprenggiebel
+Sprengkapsel
+Sprengkapseln
 Sprengkopf
 Sprengkraft
 Sprengkräfte
@@ -93695,6 +93824,7 @@ Sprittis
 Spritzbrett
 Spritzbretter
 Spritze
+Spritzen
 Spritzenangst
 Spritzenhaus
 Spritzenhäuser
@@ -93778,9 +93908,7 @@ Sprungtürme
 Sprungwurf
 Sprungwürfe
 Sprödbruch
-Sprödbruchen
 Sprödbrüche
-Sprödbrücher
 Sprödigkeit
 Sprödigkeiten
 Sprödmetall
@@ -94216,7 +94344,6 @@ Stadtmauer
 Stadtmauern
 Stadtmensch
 Stadtmenschen
-Stadtmenscher
 Stadtmitte
 Stadtmitten
 Stadtmundart
@@ -94272,6 +94399,8 @@ Stadtzentren
 Stadtzentrum
 Stafette
 Stafetten
+Staffage
+Staffagen
 Staffel
 Staffelei
 Staffeleien
@@ -94296,6 +94425,7 @@ Stagflationen
 Stagnation
 Stagnationen
 Stahl
+Stahlarbeiter
 Stahlbad
 Stahlband
 Stahlbands
@@ -94340,7 +94470,6 @@ Stahlstich
 Stahlstiche
 Stahlstift
 Stahlstifte
-Stahlstifter
 Stahltreppe
 Stahltreppen
 Stahlträger
@@ -94899,6 +95028,9 @@ Steigbügel
 Steige
 Steigen
 Steiger
+Steigermarsch
+Steigermarschen
+Steigermärsche
 Steigerung
 Steigerungen
 Steigerungsform
@@ -95038,6 +95170,7 @@ Steinsalze
 Steinsamen
 Steinsarg
 Steinschlag
+Steinschleifer
 Steinschleuder
 Steinschleudern
 Steinschloss
@@ -95095,7 +95228,6 @@ Stellenbewerber
 Stellenmarkt
 Stellenmärkte
 Stellenplan
-Stellenplane
 Stellenpläne
 Stellenwechsel
 Stellenwert
@@ -95144,7 +95276,6 @@ Stemma
 Stemmeisen
 Stemming
 Stemmloch
-Stemmlochs
 Stemmlöcher
 Stempel
 Stempelgeld
@@ -95236,6 +95367,7 @@ Sterbeziffern
 Sterbliche
 Sterblicher
 Sterblichkeit
+Stereo
 Stereoanlage
 Stereoanlagen
 Stereochemie
@@ -95244,6 +95376,7 @@ Stereolupe
 Stereolupen
 Stereometrie
 Stereopsis
+Stereos
 Stereotyp
 Stereotype
 Stereovilli
@@ -95376,6 +95509,8 @@ Steuer
 Steueraufkommen
 Steueraufschlag
 Steuerbarkeit
+Steuerbarsch
+Steuerbarsche
 Steuerbefreiung
 Steuerberater
 Steuerbetrug
@@ -95830,7 +95965,6 @@ Stocklack
 Stocklacke
 Stockmeister
 Stockmutter
-Stockmuttern
 Stockmütter
 Stockschiene
 Stockschienen
@@ -96178,6 +96312,7 @@ Strassenfeger
 Strassenfest
 Strassenfeste
 Strassenhobel
+Strassenjunge
 Strassenjungen
 Strassenjungens
 Strassenkarte
@@ -96221,7 +96356,6 @@ Strategen
 Strategie
 Strategien
 Strategieplan
-Strategieplane
 Strategiepläne
 Stratifikation
 Stratifizierung
@@ -96282,6 +96416,9 @@ Straßenglätte
 Straßenhändler
 Straßenjargon
 Straßenjargons
+Straßenjunge
+Straßenjungen
+Straßenjungens
 Straßenjungs
 Straßenkampf
 Straßenkappe
@@ -96423,7 +96560,6 @@ Streiter
 Streiterei
 Streitereien
 Streitfall
-Streitfallen
 Streitfrage
 Streitfragen
 Streitfälle
@@ -96437,6 +96573,7 @@ Streithansl
 Streithilfe
 Streithilfen
 Streithähne
+Streithämmel
 Streitigkeit
 Streitigkeiten
 Streitkolben
@@ -96585,8 +96722,6 @@ Strippe
 Strippen
 Strippenzieher
 Striptiseuse
-Strizzi
-Strizzis
 Strobe
 Stroboskop
 Stroboskope
@@ -96846,7 +96981,6 @@ Studienkollege
 Studienkollegen
 Studienordnung
 Studienplan
-Studienplane
 Studienpläne
 Studienreise
 Studienreisen
@@ -97179,7 +97313,6 @@ Stückeinleitung
 Stückelung
 Stückelungen
 Stückenzucker
-Stücker
 Stückeschreiber
 Stückkosten
 Stücklein
@@ -97198,6 +97331,8 @@ Stückzinsen
 Stühlchen
 Stühle
 Stümper
+Stümperei
+Stümpereien
 Stümpfe
 Stündchen
 Stündlein
@@ -97658,7 +97793,6 @@ Supplements
 Supplementsatz
 Supplementsätze
 Supplierplan
-Supplierplane
 Supplierpläne
 Supplierstunde
 Supplierstunden
@@ -97749,6 +97883,8 @@ Syllepsen
 Syllepsis
 Syllogismen
 Syllogismus
+Sylphe
+Sylphen
 Sylvensteinsee
 Sylvin
 Sylvine
@@ -97867,7 +98003,6 @@ Synonyme
 Synonymie
 Synonymien
 Synonymlexika
-Synonymlexikas
 Synonymlexiken
 Synonymlexikon
 Synonymlexikons
@@ -97986,6 +98121,8 @@ Säftchen
 Säfte
 Säftelehre
 Säge
+Sägebarsch
+Sägebarsche
 Sägeblatt
 Sägeblock
 Sägeblocks
@@ -97998,6 +98135,7 @@ Sägemesser
 Sägemühle
 Sägemühlen
 Sägen
+Säger
 Sägespan
 Sägespäne
 Sägestaub
@@ -98261,7 +98399,6 @@ Süßkirsche
 Süßkirschen
 Süßkram
 Süßkraut
-Süßkrauts
 Süßkräuter
 Süßmost
 Süßmoste
@@ -98324,6 +98461,9 @@ Tabulatoren
 Tabulatortaste
 Tabulatortasten
 Tabus
+Tabuthema
+Tabuthemata
+Tabuthemen
 Tabzon
 Tacariguasee
 Tacheles
@@ -98391,16 +98531,12 @@ Tag
 Tagbau
 Tagbaue
 Tagbruch
-Tagbruchen
 Tagbrüche
-Tagbrücher
 Tage
 Tagebau
 Tagebaue
 Tagebruch
-Tagebruchen
 Tagebrüche
-Tagebrücher
 Tagebuch
 Tagebücher
 Tagedieb
@@ -98978,7 +99114,6 @@ Tathergänge
 Tatkraft
 Tatmensch
 Tatmenschen
-Tatmenscher
 Tatmotiv
 Tatmotive
 Tatort
@@ -99765,7 +99900,6 @@ Terminmarkte
 Terminologie
 Terminologien
 Terminplan
-Terminplane
 Terminpläne
 Terminus
 Termite
@@ -99945,6 +100079,7 @@ Teufelei
 Teufeleien
 Teufelin
 Teufelinnen
+Teufelsbraten
 Teufelsdutzend
 Teufelshund
 Teufelshunde
@@ -100297,8 +100432,10 @@ Thrombozyt
 Thrombozyten
 Thrombozytose
 Thrombus
+Thron
 Thronanwärter
 Thronbesteigung
+Throne
 Thronen
 Thronfolge
 Thronfolgen
@@ -100436,7 +100573,6 @@ Tiefladewagen
 Tiefland
 Tieflandburg
 Tieflandburgen
-Tieflandbürge
 Tieflochbohrer
 Tiefländer
 Tiefparterre
@@ -100853,6 +100989,7 @@ Todesfalle
 Todesfallen
 Todesfatwa
 Todesfatwas
+Todesfee
 Todesfolge
 Todesfälle
 Todesgefahr
@@ -100869,6 +101006,8 @@ Todeskämpfe
 Todeslager
 Todeslos
 Todeslose
+Todesmarsch
+Todesmärsche
 Todesopfer
 Todesort
 Todesqual
@@ -101279,9 +101418,7 @@ Torschützinnen
 Torsi
 Torsion
 Torsionsbruch
-Torsionsbruchen
 Torsionsbrüche
-Torsionsbrücher
 Torsionsmodul
 Torsionsmodule
 Torsionsmoduln
@@ -101307,7 +101444,6 @@ Tortenrezepte
 Tortenschlacht
 Tortenstück
 Tortenstücke
-Tortenstücker
 Tortie
 Tortilla
 Tortillas
@@ -101318,6 +101454,7 @@ Torvorlage
 Torvorlagen
 Torwart
 Torwarte
+Torwächter
 Tory
 Tosen
 Toskaner
@@ -101350,6 +101487,7 @@ Totenbahre
 Totenbahren
 Totenbaum
 Totenbeschau
+Totenbeschwörer
 Totenbett
 Totenbetten
 Totenblume
@@ -101700,6 +101838,7 @@ Transcompiler
 Transduktion
 Transduktionen
 Transduktor
+Transept
 Transfeind
 Transfeinde
 Transfer
@@ -101738,6 +101877,7 @@ Transitstaat
 Transitstaaten
 Transjordanien
 Transkarpatien
+Transkribieren
 Transkript
 Transkripte
 Transkription
@@ -101857,7 +101997,6 @@ Trauer
 Trauerarbeit
 Trauerarbeiten
 Trauerfall
-Trauerfallen
 Trauerfeier
 Trauerfeiern
 Trauerflor
@@ -101987,6 +102126,7 @@ Treffs
 Treibarbeit
 Treibarbeiten
 Treibeis
+Treiben
 Treiber
 Treibgas
 Treibgase
@@ -102045,9 +102185,7 @@ Trendwende
 Trendwenden
 Trennbarkeit
 Trennbruch
-Trennbruchen
 Trennbrüche
-Trennbrücher
 Trennen
 Trenner
 Trennhexe
@@ -102154,9 +102292,7 @@ Treubruch
 Treubrüche
 Treue
 Treuebruch
-Treuebruchen
 Treuebrüche
-Treuebrücher
 Treueeid
 Treueeide
 Treuepflicht
@@ -102204,6 +102340,7 @@ Tribetz
 Tribetzgebirge
 Tribochemie
 Tribock
+Tribok
 Tribologie
 Tribometer
 Tribooxidation
@@ -102571,6 +102708,7 @@ Trommlerinnen
 Trompe
 Trompete
 Trompeten
+Trompeter
 Trope
 Tropen
 Tropenfrucht
@@ -102629,7 +102767,6 @@ Trottoirs
 Trotz
 Trotzburg
 Trotzburgen
-Trotzbürge
 Trotzkismus
 Trotzkist
 Trotzkisten
@@ -102712,7 +102849,6 @@ Trutschn
 Trutz
 Trutzburg
 Trutzburgen
-Trutzbürge
 Trypanophobie
 Trypanosoma
 Trypanosomen
@@ -103122,6 +103258,7 @@ Turtle
 Tusch
 Tusche
 Tuscheln
+Tuschen
 Tuschfeder
 Tuschfedern
 Tuschierplatte
@@ -103786,9 +103923,7 @@ Umhüllungen
 Umkehr
 Umkehrbarkeit
 Umkehrbruch
-Umkehrbruchen
 Umkehrbrüche
-Umkehrbrücher
 Umkehren
 Umkehrer
 Umkehrerin
@@ -104082,7 +104217,6 @@ Umverteiler
 Umverteilerin
 Umverteilung
 Umverteilungen
-Umvolkung
 Umwalten
 Umwandeln
 Umwandler
@@ -104343,7 +104477,6 @@ Unglückliche
 Unglücklicher
 Unglücklichkeit
 Unglücksfall
-Unglücksfallen
 Unglücksfälle
 Unglückshäher
 Unglücksort
@@ -104504,7 +104637,6 @@ Unreinlichkeit
 Unruh
 Unruhe
 Unruhegeist
-Unruhegeiste
 Unruhegeister
 Unruheherd
 Unruheherde
@@ -104531,7 +104663,6 @@ Unschärfe
 Unschönheit
 Unsegen
 Unsegenkraut
-Unsegenkrauts
 Unsegenkräuter
 Unsicherheit
 Unsicherheiten
@@ -105091,6 +105222,8 @@ Urhidrose
 Urhidrosen
 Urhügel
 Urikosurikum
+Urinstinkt
+Urinstinkte
 Urkeimzelle
 Urkeimzellen
 Urknalltheorie
@@ -105138,7 +105271,6 @@ Urne
 Urnen
 Urnenbestattung
 Urnengang
-Urnengangs
 Urnengänge
 Urnengänger
 Urnenpöbel
@@ -106017,6 +106149,7 @@ Vereinshaus
 Vereinshäuser
 Vereinskasse
 Vereinskassen
+Vereinsmeier
 Vereinsmitglied
 Vereinsobleute
 Vereinsobmann
@@ -106400,7 +106533,6 @@ Verkehrsadern
 Verkehrsampel
 Verkehrsampeln
 Verkehrsamt
-Verkehrsamte
 Verkehrsansicht
 Verkehrsdaten
 Verkehrshubbel
@@ -106439,6 +106571,7 @@ Verkehrswege
 Verkehrswende
 Verkehrswesen
 Verkehrszeichen
+Verkehrsämter
 Verkehrtheit
 Verkehrtheiten
 Verkehrung
@@ -107424,7 +107557,6 @@ Vertragsknecht
 Vertragsknechte
 Vertragsküste
 Vertragsküsten
-Vertragsoman
 Vertragspartei
 Vertragspartner
 Vertragsrecht
@@ -107515,7 +107647,6 @@ Verwahrstelle
 Verwahrstellen
 Verwahrstück
 Verwahrstücke
-Verwahrstücker
 Verwahrung
 Verwahrungen
 Verwaisen
@@ -107870,6 +108001,7 @@ Viehzeug
 Viehzeuge
 Viehzucht
 Viehzuchten
+Viehzüchter
 Vieldeutigkeit
 Vieldrahtkammer
 Vieleck
@@ -108028,6 +108160,7 @@ Vikare
 Vikariat
 Viktimisierung
 Viktimologie
+Viktoriabarsch
 Viktualien
 Viktualienmarkt
 Villa
@@ -108187,7 +108320,6 @@ Vitalzeichen
 Vitamin
 Vitamine
 Vitaminmangel
-Vitaminmangeln
 Vitaminmängel
 Vitiligines
 Vitiligo
@@ -108393,7 +108525,6 @@ Volksbewegungen
 Volksbildung
 Volksburg
 Volksburgen
-Volksbürge
 Volksdemokratie
 Volksdeutsche
 Volksdeutscher
@@ -108414,8 +108545,6 @@ Volksfront
 Volksfronten
 Volksgeist
 Volksgeister
-Volksgenosse
-Volksgenossen
 Volksgenossin
 Volksgericht
 Volksgerichte
@@ -108652,9 +108781,7 @@ Volumen
 Volumenanteil
 Volumenanteile
 Volumenbruch
-Volumenbruchen
 Volumenbrüche
-Volumenbrücher
 Volumenelement
 Volumenelemente
 Volumenprozent
@@ -109010,6 +109137,7 @@ Vorläufigkeiten
 Vormachen
 Vormacht
 Vormahlzahn
+Vormarsch
 Vormaterial
 Vormaterialien
 Vormauer
@@ -109031,6 +109159,7 @@ Vormunderinnen
 Vormundschaft
 Vormundschaften
 Vormächte
+Vormärsche
 Vormünder
 Vorname
 Vornamen
@@ -109435,7 +109564,6 @@ Wachspapier
 Wachspapiere
 Wachsstift
 Wachsstifte
-Wachsstifter
 Wachstropfen
 Wachstube
 Wachstuben
@@ -109451,10 +109579,12 @@ Wachstumswenden
 Wachszieher
 Wachszinsiger
 Wacht
+Wachtel
 Wachtelei
 Wachteleier
 Wachtelkönig
 Wachtelkönige
+Wachteln
 Wachten
 Wachtgeld
 Wachtgelder
@@ -109495,6 +109625,7 @@ Wadenkrämpfe
 Wadenwickel
 Wadi
 Wadis
+Wafer
 Waffe
 Waffel
 Waffeleisen
@@ -109513,7 +109644,6 @@ Waffenexpertin
 Waffenfliege
 Waffenfliegen
 Waffengang
-Waffengangs
 Waffengattung
 Waffengattungen
 Waffengänge
@@ -109583,7 +109713,6 @@ Wagerland
 Wagerländer
 Wagestück
 Wagestücke
-Wagestücker
 Waggon
 Waggone
 Waggons
@@ -109813,6 +109942,7 @@ Waldlauchs
 Waldlichtung
 Waldlichtungen
 Waldländer
+Waldläufer
 Waldmeister
 Waldmeistersaft
 Waldmurmeltier
@@ -109832,6 +109962,8 @@ Waldschlucht
 Waldschluchten
 Waldschnepfe
 Waldschnepfen
+Waldschrat
+Waldschrate
 Waldsterben
 Waldstück
 Waldstücke
@@ -109966,7 +110098,6 @@ Wandelanleihe
 Wandelanleihen
 Wandelbarkeit
 Wandelgang
-Wandelgangs
 Wandelgänge
 Wandelhalle
 Wandelhallen
@@ -110001,6 +110132,8 @@ Wandermönch
 Wandermönche
 Wandern
 Wanderparkplatz
+Wanderpokal
+Wanderpokale
 Wanderprediger
 Wanderröte
 Wanderröten
@@ -110259,6 +110392,8 @@ Wartenbergrad
 Wartenummer
 Wartenummern
 Warteraum
+Warterei
+Wartereien
 Warterunden
 Warteräume
 Wartesaal
@@ -110291,7 +110426,6 @@ Warzenhof
 Warzenhöfe
 Warzenkopf
 Warzenkraut
-Warzenkrauts
 Warzenkräuter
 Warzenköpfe
 Warzenschlange
@@ -110430,7 +110564,6 @@ Wassergas
 Wassergehalt
 Wassergehalte
 Wassergeist
-Wassergeiste
 Wassergeister
 Wasserglas
 Wassergläser
@@ -110791,6 +110924,7 @@ Wechselverben
 Wechselvordruck
 Wechselwirken
 Wechselwirkung
+Wechsler
 Wechte
 Wechten
 Weck
@@ -110801,7 +110935,6 @@ Wecker
 Weckerl
 Weckerln
 Weckglas
-Weckglasen
 Weckgläser
 Weckmann
 Weckmänner
@@ -110905,6 +111038,7 @@ Wegleuchte
 Wegleuchten
 Weglänge
 Weglängen
+Wegmachen
 Wegmarke
 Wegmarken
 Wegmarkierung
@@ -110997,6 +111131,8 @@ Wehgeschrei
 Wehklagen
 Wehl
 Wehle
+Wehleidigkeit
+Wehleidigkeiten
 Wehmut
 Wehmutter
 Wehmütiger
@@ -111470,7 +111606,6 @@ Weißkittel
 Weißkohl
 Weißkohle
 Weißkraut
-Weißkrauts
 Weißkräuter
 Weißkäse
 Weißling
@@ -111528,7 +111663,6 @@ Wellenfahrplan
 Wellenfahrpläne
 Wellenfunktion
 Wellengang
-Wellengangs
 Wellengleichung
 Wellengänge
 Wellenimpedanz
@@ -111585,7 +111719,6 @@ Welschkohl
 Welschkohle
 Welschkorn
 Welschkraut
-Welschkrauts
 Welschkräuter
 Welschlandjahr
 Welschlandjahre
@@ -111617,7 +111750,6 @@ Weltbevölkerung
 Weltbild
 Weltbilder
 Weltbrand
-Weltbrands
 Weltbrände
 Weltbühne
 Weltbühnen
@@ -111638,7 +111770,6 @@ Welten
 Weltenberg
 Weltenberge
 Weltenbrand
-Weltenbrands
 Weltenbrände
 Weltenbummler
 Weltenbummlerin
@@ -111987,6 +112118,8 @@ Werkunterrichte
 Werkverzeichnis
 Werkzeug
 Werkzeugbox
+Werkzeuge
+Werkzeugen
 Werkzeugkasten
 Werkzeugkegel
 Werkzeugkiste
@@ -112116,7 +112249,6 @@ Wertzuwachs
 Wertzuwächse
 Werwolf
 Werwölfe
-Wes
 Wesen
 Wesenheit
 Wesensart
@@ -112145,7 +112277,6 @@ Wespentaille
 Wespentaillen
 Wesselmann
 Wesselmänner
-Wessen
 Wessenfall
 Wessenfälle
 Wessi
@@ -112361,6 +112492,8 @@ Wicke
 Wickel
 Wickelbär
 Wickelbären
+Wickelkind
+Wickelkinder
 Wickeln
 Wickelraum
 Wickelräume
@@ -112375,6 +112508,7 @@ Wickeltuche
 Wickeltücher
 Wickelung
 Wicken
+Wickler
 Wicklung
 Wicklungen
 Widder
@@ -112606,6 +112740,7 @@ Wildgans
 Wildgänse
 Wildheit
 Wildheiten
+Wildhüter
 Wildkaninchen
 Wildkatze
 Wildkatzen
@@ -112697,9 +112832,7 @@ Windaugen
 Windbergbahn
 Windbeutel
 Windbruch
-Windbruchen
 Windbrüche
-Windbrücher
 Windchen
 Windchill
 Winde
@@ -112743,7 +112876,6 @@ Windkraftwerk
 Windkraftwerke
 Windkühle
 Windloch
-Windlochs
 Windlöcher
 Windmesser
 Windmühle
@@ -112958,6 +113090,8 @@ Wirkwaren
 Wirkwiderstand
 Wirkwiderstände
 Wirren
+Wirrkopf
+Wirrköpfe
 Wirrnis
 Wirrnisse
 Wirrnissen
@@ -112997,6 +113131,7 @@ Wischen
 Wischer
 Wischerin
 Wischerinnen
+Wischiwaschi
 Wischlappen
 Wischmopp
 Wischmopps
@@ -113263,6 +113398,8 @@ Wolframit
 Wolframite
 Wolfsangel
 Wolfsangeln
+Wolfsbarsch
+Wolfsbarsche
 Wolfsburger
 Wolfsburgerin
 Wolfsfell
@@ -113273,7 +113410,6 @@ Wolfsmagen
 Wolfsmaul
 Wolfsmensch
 Wolfsmenschen
-Wolfsmenscher
 Wolfsmilch
 Wolfsmilchen
 Wolfsmägen
@@ -113385,9 +113521,7 @@ Wortbildungen
 Wortbreite
 Wortbreiten
 Wortbruch
-Wortbruchen
 Wortbrüche
-Wortbrücher
 Wortbuch
 Wortbücher
 Worte
@@ -113589,7 +113723,6 @@ Wunderwuzzi
 Wundheilung
 Wundheilungen
 Wundkraut
-Wundkrauts
 Wundkräuter
 Wundliegen
 Wundrand
@@ -113597,6 +113730,8 @@ Wundreiben
 Wundrose
 Wundrosen
 Wundränder
+Wundsalbe
+Wundsalben
 Wundsein
 Wundstarrkrampf
 Wundärzte
@@ -113769,6 +113904,7 @@ Wutz
 Wutzen
 Wuvulu
 Wuzzeln
+Wyvern
 Wächter
 Wächterlein
 Wächterlöwe
@@ -113802,7 +113938,6 @@ Währen
 Währung
 Währungen
 Währungsamt
-Währungsamte
 Währungsbank
 Währungsbanken
 Währungsbehörde
@@ -113827,6 +113962,7 @@ Währungssystem
 Währungssysteme
 Währungsunion
 Währungsunionen
+Währungsämter
 Wäldchen
 Wälder
 Wälle
@@ -113916,7 +114052,6 @@ Wäscheleinen
 Wäscheliste
 Wäschelisten
 Wäschemangel
-Wäschemangeln
 Wäschemängel
 Wäschen
 Wäschepilz
@@ -114236,6 +114371,8 @@ Zabergäu
 Zabergäurenette
 Zacke
 Zacken
+Zackenbarsch
+Zackenbarsche
 Zackenfirn
 Zackenfirne
 Zackern
@@ -114416,7 +114553,6 @@ Zapfen
 Zapfengeld
 Zapfengelder
 Zapfenloch
-Zapfenlochs
 Zapfenlöcher
 Zapfenstreich
 Zapfenstreiche
@@ -114475,6 +114611,8 @@ Zauberkunden
 Zauberkunst
 Zauberkünste
 Zauberkünstler
+Zauberlehrling
+Zauberlehrlinge
 Zaubermacht
 Zaubermächte
 Zaubern
@@ -114850,7 +114988,6 @@ Zeitlupen
 Zeitmanagement
 Zeitmanagements
 Zeitmangel
-Zeitmangeln
 Zeitmaschine
 Zeitmaschinen
 Zeitmaß
@@ -114988,11 +115125,14 @@ Zellfusionen
 Zellgenetik
 Zellgift
 Zellgifte
+Zellglas
+Zellgläser
 Zellkern
 Zellkerne
 Zellkernteilung
 Zellmembran
 Zellmembranen
+Zellophan
 Zellplasma
 Zellplasmen
 Zellskelett
@@ -115124,6 +115264,7 @@ Zentrumsbauer
 Zentrumsbauern
 Zenturie
 Zenturien
+Zenturio
 Zeolith
 Zeolithe
 Zeolithen
@@ -115389,6 +115530,7 @@ Zichorien
 Zichorienwasser
 Zichorienwässer
 Zicke
+Zicken
 Zickenterror
 Zicklein
 Zickzack
@@ -115636,6 +115778,7 @@ Zimmermeister
 Zimmermeisterin
 Zimmermädchen
 Zimmermänner
+Zimmern
 Zimmernummer
 Zimmernummern
 Zimmerpflanze
@@ -116107,6 +116250,7 @@ Zuarbeiten
 Zuarbeiter
 Zub
 Zubau
+Zubauen
 Zubauten
 Zubehandelnde
 Zubehör
@@ -116351,8 +116495,10 @@ Zugfolgebetrieb
 Zugführer
 Zugführerin
 Zugführerinnen
+Zugkraft
 Zugkreuzung
 Zugkreuzungen
+Zugkräfte
 Zugluft
 Zugmaschine
 Zugmaschinen
@@ -116499,7 +116645,6 @@ Zumessventil
 Zumessventile
 Zumischung
 Zumischungen
-Zumpferl
 Zumuten
 Zumutung
 Zumutungen
@@ -117014,7 +117159,6 @@ Zweitstimme
 Zweitstimmen
 Zweitstück
 Zweitstücke
-Zweitstücker
 Zweitwohnsitz
 Zweitwohnsitze
 Zweitwohnung
@@ -117058,7 +117202,6 @@ Zwergkäfer
 Zwerglein
 Zwergmensch
 Zwergmenschen
-Zwergmenscher
 Zwergmispel
 Zwergmispeln
 Zwergohreule
@@ -117283,6 +117426,7 @@ Zyklone
 Zyklonfilter
 Zyklop
 Zyklopen
+Zyklotron
 Zyklus
 Zyklusstörung
 Zyklusstörungen
@@ -117295,7 +117439,6 @@ Zylinderköpfe
 Zylinderrad
 Zylinderstift
 Zylinderstifte
-Zylinderstifter
 Zymbal
 Zyniker
 Zynikerin
@@ -117608,6 +117751,7 @@ abessen
 abessinisch
 abfackeln
 abfahrbereit
+abfahren
 abfahrtbereit
 abfallen
 abfallend
@@ -117851,6 +117995,7 @@ abkommen
 abkoppeln
 abkoten
 abkrageln
+abkratzen
 abkriegen
 abkupfern
 abkuppeln
@@ -117878,6 +118023,7 @@ abledern
 ablegen
 ablehnen
 ablehnend
+ableisten
 ableistisch
 ableitbar
 ableiten
@@ -118103,6 +118249,8 @@ absolutistisch
 absolvieren
 absonderlich
 absondern
+absorbieren
+absorbierend
 absortieren
 abspacen
 abspacken
@@ -118251,6 +118399,7 @@ abwärts
 abwürgen
 abzahlbar
 abzahlen
+abzapfen
 abzappeln
 abzehren
 abzeichnen
@@ -118366,6 +118515,7 @@ additiv
 ade
 adelig
 adeln
+adhibieren
 adhortativ
 adhärieren
 adhäsiv
@@ -118390,6 +118540,7 @@ adressieren
 adressiert
 adrett
 adriatisch
+adsorbieren
 adsorptiv
 adstringierend
 adult
@@ -119225,6 +119376,7 @@ anplingen
 anprangern
 anpreien
 anpreisen
+anprobieren
 anprüfen
 anpusten
 anpöbeln
@@ -119532,6 +119684,8 @@ applizieren
 appliziert
 apportieren
 appretieren
+approbieren
+approbiert
 appropriieren
 approximal
 approximativ
@@ -119670,6 +119824,9 @@ asserieren
 assertiv
 assertorisch
 asservieren
+assig
+assimilieren
+assistieren
 assoziativ
 assoziieren
 assyriologisch
@@ -120401,6 +120558,7 @@ ausgliedern
 ausglühen
 ausgraben
 ausgrauen
+ausgreifen
 ausgreifend
 ausgrenzen
 ausgräten
@@ -120532,6 +120690,8 @@ ausposaunen
 auspowern
 auspreisen
 auspressen
+ausprobieren
+ausprobierend
 ausprägen
 auspumpen
 auspusten
@@ -120882,6 +121042,7 @@ bakteriolytisch
 bakterizid
 baktrisch
 balancieren
+balbieren
 bald
 baldestmöglich
 baldig
@@ -120890,6 +121051,7 @@ baldmöglichst
 balearisch
 balgen
 balinesisch
+balkanisch
 balkanisieren
 ballaballa
 ballasten
@@ -120925,6 +121087,7 @@ bappen
 bar
 barbadisch
 barbarisch
+barbieren
 barbusig
 barbäuchig
 bardisch
@@ -120942,6 +121105,7 @@ barock
 barometrisch
 barrierefrei
 barrikadieren
+barsch
 bartlos
 barttragend
 barzen
@@ -121183,6 +121347,7 @@ befürsorgen
 befürworten
 begaben
 begabt
+begaffen
 begaunern
 begeben
 begegnen
@@ -121237,6 +121402,7 @@ begutachten
 begutachtet
 begünstigen
 begünstigt
+begütert
 begütigen
 behaaren
 behaart
@@ -121786,6 +121952,7 @@ besinnlich
 besinnungslos
 besitzanzeigend
 besitzen
+besitzend
 besitzgierig
 besitzlos
 besitzt
@@ -121794,6 +121961,7 @@ besolden
 besondere
 besonders
 besonnen
+besorgen
 besorgt
 bespaßen
 bespeien
@@ -121939,6 +122107,7 @@ betten
 bettfertig
 bettlägerig
 bettlägrig
+betucht
 betuddeln
 betulich
 betun
@@ -122218,6 +122387,7 @@ blankgescheuert
 blanko
 blankpoliert
 blankziehen
+blasen
 blasiert
 blasig
 blasonieren
@@ -122292,6 +122462,7 @@ blockieren
 blockierend
 blockiert
 bloggen
+blond
 blondgelockt
 blondgeschopft
 blondhaarig
@@ -122352,6 +122523,7 @@ blün
 blütenweiss
 blütenweiß
 bockbeinig
+bocken
 bockig
 bocklos
 bocksteif
@@ -122378,6 +122550,7 @@ bombardieren
 bombastisch
 bomben
 bombensicher
+bombieren
 bombig
 bomätschen
 bonapartistisch
@@ -122556,6 +122729,7 @@ buccal
 buchbar
 buchen
 buchhalterisch
+buchstabieren
 buchstäblich
 buchverliebt
 buckelig
@@ -122566,6 +122740,7 @@ budgetieren
 buffen
 bugsieren
 buhen
+buhlen
 bukkal
 bukolisch
 bukowinadeutsch
@@ -122653,6 +122828,7 @@ bürgen
 bürgerfeindlich
 bürgerlich
 bürokratisch
+bürsten
 bürstig
 büschelförmig
 büschelweise
@@ -122856,6 +123032,7 @@ dahingegen
 dahingehen
 dahingehend
 dahingeschieden
+dahinleben
 dahinmähen
 dahinpreschen
 dahinraffen
@@ -123267,6 +123444,7 @@ desmal
 desodorieren
 desodorierend
 desolat
+desorbieren
 desorganisiert
 desorientieren
 desorientiert
@@ -123959,6 +124137,7 @@ durchmischt
 durchmogeln
 durchmüssen
 durchnagen
+durchnehmen
 durchnudeln
 durchnässen
 durchnässt
@@ -124523,6 +124702,7 @@ einlesen
 einleuchten
 einleuchtend
 einliefern
+einlochen
 einloggen
 einlullen
 einläuten
@@ -124836,6 +125016,7 @@ elastisch
 elastomer
 elbisch
 elefantös
+elegant
 elegisch
 elektiv
 elektrifizieren
@@ -125006,6 +125187,7 @@ engen
 engherzig
 englisch
 engmaschig
+engobieren
 engstirnig
 enigmatisch
 enkaptisch
@@ -125188,6 +125370,7 @@ entmutigen
 entmutigend
 entmutigt
 entmündigen
+entnazifizieren
 entnehmen
 entnerven
 entnervt
@@ -125665,6 +125848,7 @@ errechenbar
 errechnen
 erregbar
 erregen
+erregend
 erregt
 erreichbar
 erreichen
@@ -125717,6 +125901,7 @@ ersetzen
 ersetzlich
 ersichtlich
 ersinnen
+ersitzen
 ersonnen
 ersparen
 erspielen
@@ -126257,6 +126442,7 @@ feierlich
 feiern
 feiertags
 feig
+feige
 feigeln
 feil
 feilbieten
@@ -126405,6 +126591,7 @@ fetzen
 fetzendeppert
 fetzig
 fetzt
+feucht
 feuchten
 feuchtfröhlich
 feuchtheiß
@@ -126527,6 +126714,7 @@ flackrig
 fladern
 flagellieren
 flagrant
+flambieren
 flamboyant
 flammen
 flammend
@@ -126597,6 +126785,8 @@ fliegen
 fliegend
 fliehen
 fliesen
+fliessen
+fließen
 fließend
 fließfähig
 flimmern
@@ -126913,6 +127103,7 @@ fremdstaatlich
 frenetisch
 frequent
 frequentieren
+fressen
 fressgierig
 fresssüchtig
 fretten
@@ -127012,6 +127203,7 @@ frühs
 frühstücken
 frühzeitig
 frühzeitlich
+fuchsen
 fuchsig
 fuchteln
 fuchtig
@@ -127482,6 +127674,7 @@ gehäuft
 gehäusetragend
 gehören
 gehörend
+gehörig
 gehörlos
 gehörnt
 geiern
@@ -127731,6 +127924,7 @@ geradlinig
 gerafft
 geraten
 geraum
+gerben
 gerecht
 gerechterweise
 gerechtfertigt
@@ -128605,6 +128799,7 @@ halbgar
 halbgefüllt
 halbherzig
 halbhoch
+halbieren
 halbimmergrün
 halbjährig
 halbjährlich
@@ -128622,6 +128817,7 @@ halbquantitativ
 halbseiden
 halbseitig
 halbstaatlich
+halbstark
 halbstocks
 halbstündig
 halbstündlich
@@ -128726,6 +128922,7 @@ harnen
 harntreibend
 harpunieren
 harren
+harsch
 harschen
 hart
 hartgesotten
@@ -128773,6 +128970,7 @@ hausbacken
 hauseigen
 hausen
 hausförmig
+hausgebacken
 hausgemacht
 hausgesessen
 haushalten
@@ -129248,6 +129446,7 @@ herumnörgeln
 herumopern
 herumpfuschen
 herumpoltern
+herumprobieren
 herumprotzen
 herumpöbeln
 herumquasseln
@@ -130443,6 +130642,7 @@ inhaltsbezogen
 inhaltsgleich
 inhaltsleer
 inhaltslos
+inhibieren
 inhibitorisch
 inhomogen
 inhouse
@@ -130541,6 +130741,7 @@ insgesamt
 insignifikant
 insinuieren
 insistieren
+inskribieren
 insofern
 insolent
 insolvent
@@ -131334,6 +131535,7 @@ klar
 klarerweise
 klarkommen
 klarlegen
+klarmachen
 klaro
 klarspülen
 klarstellen
@@ -131444,6 +131646,7 @@ klumpen
 klumpig
 kläffen
 kläglich
+klären
 klönen
 klöppeln
 klösterlich
@@ -131456,10 +131659,12 @@ knabenhaft
 knacken
 knacketrocken
 knackfrisch
+knackig
 knacksen
 knacktrocken
 knallbunt
 knallebunt
+knallen
 knalleng
 knallevoll
 knallhart
@@ -131483,6 +131688,7 @@ knebeln
 knechten
 knechtisch
 kneifen
+kneipen
 kneten
 knibbeln
 knicken
@@ -131534,6 +131740,7 @@ knurren
 knurrig
 knusper
 knuspern
+knusprig
 knutschen
 knäblich
 knöchelfrei
@@ -131579,6 +131786,7 @@ koinzidierend
 kokeln
 kokett
 kokettieren
+kollabieren
 kollaborieren
 kollateral
 kollationieren
@@ -132123,6 +132331,7 @@ krümlig
 krümmen
 krüsch
 kubanisch
+kubieren
 kubisch
 kubistisch
 kucken
@@ -132202,6 +132411,7 @@ kursiv
 kursorisch
 kurven
 kurvenräubern
+kurvig
 kurz
 kurzarbeiten
 kurzatmig
@@ -132498,6 +132708,8 @@ lebhaft
 leblos
 lechzen
 leck
+lecken
+lecker
 leckerfritzig
 leckermäulig
 leckerschmecker
@@ -132945,6 +133157,7 @@ luzid
 lydisch
 lymphatisch
 lyophilisieren
+lyrisch
 lächeln
 lächerlich
 lädieren
@@ -133228,6 +133441,7 @@ mauritisch
 mausartig
 mauscheln
 mause
+mausen
 mausern
 mausetot
 mausgrau
@@ -133780,6 +133994,7 @@ monetarisierbar
 monetarisieren
 monetisieren
 monetär
+mongolisch
 monieren
 monochrom
 monochromatisch
@@ -134041,6 +134256,7 @@ nachbauen
 nachbehandeln
 nachbessern
 nachbestellen
+nachbeten
 nachbilden
 nachbleiben
 nachblicken
@@ -134195,6 +134411,7 @@ nackig
 nadelbaumartig
 nadelförmig
 nagelfest
+nageln
 nagelneu
 nagen
 nagend
@@ -134248,6 +134465,7 @@ nasenwärts
 naserümpfend
 naseweis
 nasführen
+nass
 nassauern
 nasschemisch
 nassforsch
@@ -134574,6 +134792,8 @@ nil
 nilisch
 nillenkrank
 nilotisch
+nimbieren
+nimbiert
 nimmer
 nimmerdar
 nimmermehr
@@ -134981,6 +135201,7 @@ organisiert
 organismisch
 organoleptisch
 organologisch
+orgeln
 orgiastisch
 orientalisch
 orientieren
@@ -135664,6 +135885,7 @@ plinianisch
 plinsen
 plissieren
 plockern
+plombieren
 ploppen
 plosiv
 plump
@@ -135935,6 +136157,8 @@ probat
 probehalber
 proben
 probeweise
+probieren
+probierend
 problematisch
 problembehaftet
 problemlos
@@ -135966,6 +136190,7 @@ programmieren
 programmiert
 progredient
 progressiv
+prohibieren
 prohibitiv
 proiranisch
 projektieren
@@ -136031,6 +136256,7 @@ protokollieren
 prototypisch
 prototürkisch
 protzen
+protzig
 provenzalisch
 proviantieren
 provinziell
@@ -136173,6 +136399,7 @@ puddeln
 pudeln
 pudelnass
 pudelwohl
+pudern
 pueril
 puerilistisch
 puffen
@@ -136297,6 +136524,7 @@ quatern
 quatschen
 queer
 queerfeindlich
+quellen
 quellenfrei
 quelloffen
 quengelig
@@ -136487,6 +136715,7 @@ rausbekommen
 rausboxen
 rausbringen
 rauscharm
+rauschen
 rauschig
 rausdrehen
 rausekeln
@@ -136882,6 +137111,8 @@ resistent
 resistiv
 resolut
 resonieren
+resorbierbar
+resorbieren
 respektabel
 respektieren
 respektiert
@@ -137051,6 +137282,7 @@ roden
 roger
 roh
 rohstoffarm
+rollen
 rollenförmig
 rollieren
 rollstuhlgängig
@@ -137149,6 +137381,7 @@ rumbandusen
 rumblödeln
 rumbringen
 rumbrüllen
+rumeiern
 rumfaulenzen
 rumfuchteln
 rumfuckeln
@@ -137237,6 +137470,7 @@ runterwürgen
 runterziehen
 runzelig
 runzeln
+runzlig
 rupfen
 ruppig
 rural
@@ -137714,6 +137948,7 @@ schlagzeilen
 schlaksig
 schlammartig
 schlammig
+schlampert
 schlampig
 schlangenartig
 schlangenförmig
@@ -137746,6 +137981,7 @@ schlechtweg
 schlechtwegs
 schlecken
 schleckig
+schleichen
 schleichend
 schleierhaft
 schleifen
@@ -138223,6 +138459,7 @@ schwirren
 schwitzen
 schwofen
 schwojen
+schwulstig
 schwunglos
 schwungvoll
 schwupp
@@ -138668,6 +138905,7 @@ silberig
 silbern
 silberweiß
 silberähnlich
+silbieren
 silbisch
 silbrig
 silbrigweiss
@@ -138916,6 +139154,8 @@ spalten
 spalterbig
 spanabhebend
 spanienweit
+spanisch
+spannen
 spannend
 spannern
 spannungsarm
@@ -139010,6 +139250,7 @@ spitz
 spitzbekommen
 spitzbübisch
 spitze
+spitzeln
 spitzen
 spitzenmässig
 spitzenmäßig
@@ -139068,6 +139309,7 @@ sprinten
 spriten
 spritig
 spritzeln
+spritzen
 spritzig
 sprossen
 spruchreif
@@ -139532,6 +139774,7 @@ strählen
 strähnig
 strämmen
 sträuben
+strömen
 strömend
 strümpfig
 stubenrein
@@ -139654,6 +139897,7 @@ subquadratisch
 subrezent
 subsidiär
 subsistieren
+subskribieren
 substantiell
 substantiieren
 substantiiert
@@ -140343,6 +140587,7 @@ transident
 transient
 transitiv
 transitorisch
+transkribieren
 transliterieren
 translozieren
 transloziert
@@ -140405,6 +140650,7 @@ treffen
 treffend
 trefflich
 treffsicher
+treiben
 treideln
 treife
 trenden
@@ -140568,6 +140814,7 @@ tunlich
 tunlichst
 tunneln
 tupfen
+turbieren
 turbulent
 turingmächtig
 turinisch
@@ -141190,6 +141437,7 @@ unerhört
 unerkannt
 unerkennbar
 unerklärlich
+unerlaubt
 unerledigt
 unerlässlich
 unermesslich
@@ -141541,6 +141789,7 @@ unnachsichtig
 unnahbar
 unnatürlich
 unnennbar
+unnimbiert
 unnormal
 unnotwendig
 unnötig
@@ -141637,7 +141886,6 @@ unseretwegen
 unseriös
 unserseits
 unsertwegen
-unsexy
 unsicher
 unsichtbar
 unsichtig
@@ -143049,6 +143297,7 @@ verschlackt
 verschlafen
 verschlagen
 verschlagworten
+verschlampen
 verschlechtern
 verschleiern
 verschleiernd
@@ -144310,6 +144559,7 @@ weglegen
 weglenken
 weglesen
 weglos
+wegmachen
 wegmobben
 wegnehmen
 wegpacken
@@ -144580,7 +144830,6 @@ wertschätzen
 werturteilsfrei
 wertvoll
 werweissen
-wes
 wesenhaft
 wesenlos
 wesenseigen
@@ -144590,7 +144839,6 @@ wesensverwandt
 wesentlich
 weserisch
 weshalb
-wessen
 wessentwegen
 westafrikanisch
 westarmenisch
@@ -144740,6 +144988,7 @@ willensstark
 willentlich
 willfahren
 willfährig
+willig
 willigen
 willkommen
 willkürlich
@@ -145215,6 +145464,7 @@ zerfransen
 zerfressen
 zerfressend
 zerfurchen
+zerfurcht
 zergehen
 zergen
 zergliedern
@@ -145351,6 +145601,7 @@ zetteln
 zeugen
 zeugungsfähig
 zeugungsunfähig
+zicken
 zickig
 zickzack
 ziehen
@@ -145370,6 +145621,7 @@ zierlich
 zig
 zigfach
 zigmal
+zimmern
 zimperlich
 zinken
 zinkhaltig
@@ -145435,6 +145687,7 @@ zuallererst
 zuallerletzt
 zuarbeiten
 zuballern
+zubauen
 zubeissen
 zubeißen
 zubereiten
@@ -146735,7 +146988,6 @@ zürnen
 Übermorgen
 Übermut
 Übermutter
-Übermuttern
 Übermächte
 Übermächtigkeit
 Übermäntel

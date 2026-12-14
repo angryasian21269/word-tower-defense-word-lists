@@ -13,7 +13,8 @@ it comes from. Each folder holds its list and that list's licence text: keep the
 
 What changed from the sources: the lists keep base forms and plurals (Spanish, French and Portuguese
 also some feminine and derived forms), 3 to 15 letters as the game's tiles spell them, with words
-unsuitable for a children's game removed.
+unsuitable for a children's game removed, and (December 2026, after a review) some everyday words a
+source lacks added by hand.
 
 The game's other languages use lists under permissive licences (Dutch: OpenTaal, CC BY 3.0; Polish:
 sjp.pl, Apache 2.0; Italian: MultiWordNet and ItalWordNet) and are not republished here.
